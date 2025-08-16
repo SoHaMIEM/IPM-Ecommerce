@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="english">
+  <head>
+    <title>exported project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./sign-up.css" rel="stylesheet" />
+
+      <div class="sign-up-container">
+        <div class="sign-up-sign-up">
+          <div class="sign-up-top-header">
+            <div class="sign-up-frame746">
+              <div class="sign-up-frame555">
+                <span class="sign-up-text10 Title14PXRegular">
+                  Summer Sale For All Swim Suits And Free Express Delivery - OFF
+                  50%!
+                </span>
+                <span class="sign-up-text11">ShopNow</span>
+              </div>
+              <div class="sign-up-frame549">
+                <span class="sign-up-text12 Title14PXRegular">English</span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="DropDownI149"
+                  class="sign-up-drop-down"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="sign-up-header1">
+            <div class="sign-up-frame556">
+              <div class="sign-up-logo1">
+                <span class="sign-up-text13 Heading24PXBold">Exclusive</span>
+              </div>
+              <div class="sign-up-frame554">
+                <div class="sign-up-header2">
+                  <span class="sign-up-text14 Title16PXRegular">Home</span>
+                </div>
+                <div class="sign-up-header3">
+                  <span class="sign-up-text15 Title16PXRegular">Contact</span>
+                </div>
+                <div class="sign-up-header4">
+                  <span class="sign-up-text16 Title16PXRegular">About</span>
+                </div>
+                <div class="sign-up-header5">
+                  <span class="sign-up-text17 Title16PXRegular">Sign Up</span>
+                  <div class="sign-up-under-line1">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Line1I149"
+                      class="sign-up-line11"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="sign-up-frame552">
+              <div class="sign-up-search-component-set">
+                <div class="sign-up-frame550">
+                  <span class="sign-up-text18 Title12PXRegular">
+                    What are you looking for?
+                  </span>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Component2I149"
+                    class="sign-up-component2"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sign-up-line31">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line3I153"
+              class="sign-up-line32"
+            />
+          </div>
+          <div class="sign-up-frame760">
+            <div class="sign-up-side-image">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="dlbeatsnoop11531"
+                class="sign-up-dlbeatsnoop1"
+              />
+            </div>
+            <div class="sign-up-frame759">
+              <div class="sign-up-frame753">
+                <span class="sign-up-text19 Heading36PXMedium">
+                  Create an account
+                </span>
+                <span class="sign-up-text20 Title16PXRegular">
+                  Enter your details below
+                </span>
+              </div>
+              <div class="sign-up-frame758">
+                <div class="sign-up-frame757">
+                  <div class="sign-up-frame754">
+                    <span class="sign-up-text21 Title16PXRegular">Name</span>
+                    <div class="sign-up-under-line2">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Line1I153"
+                        class="sign-up-line12"
+                      />
+                    </div>
+                  </div>
+                  <div class="sign-up-frame755">
+                    <span class="sign-up-text22 Title16PXRegular">
+                      Email or Phone Number
+                    </span>
+                    <div class="sign-up-under-line3">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Line1I153"
+                        class="sign-up-line13"
+                      />
+                    </div>
+                  </div>
+                  <div class="sign-up-frame756">
+                    <span class="sign-up-text23 Title16PXRegular">
+                      Password
+                    </span>
+                    <div class="sign-up-under-line4">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Line1I153"
+                        class="sign-up-line14"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="sign-up-frame752">
+                  <button class="sign-up-button">
+                    <span class="sign-up-text24 Title16PXMedium">
+                      Create Account
+                    </span>
+                  </button>
+                  <div class="sign-up-frame751">
+                    <div class="sign-up-google-s-ignup">
+                      <div class="sign-up-frame748">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="IconGoogleI155"
+                          class="sign-up-icon-google"
+                        />
+                        <span class="sign-up-text25 Title16PXRegular">
+                          Sign up with Google
+                        </span>
+                      </div>
+                    </div>
+                    <div class="sign-up-frame750">
+                      <span class="sign-up-text26 Title16PXRegular">
+                        Already have account?
+                      </span>
+                      <div class="sign-up-frame749">
+                        <span class="sign-up-text27 Title16PXMedium">
+                          Log in
+                        </span>
+                        <div class="sign-up-under-line5">
+                          <img
+                            src="public/external/line1i155-3a0q.svg"
+                            alt="Line1I155"
+                            class="sign-up-line15"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sign-up-footer">
+            <div class="sign-up-frame643">
+              <div class="sign-up-under-line6">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Line1I155"
+                  class="sign-up-line16"
+                />
+              </div>
+              <div class="sign-up-frame67">
+                <div class="sign-up-frame66">
+                  <div class="sign-up-iconcopyright">
+                    <div class="sign-up-group1">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI155"
+                        class="sign-up-vector5"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI155"
+                        class="sign-up-vector6"
+                      />
+                    </div>
+                  </div>
+                  <span class="sign-up-text28 Title16PXRegular">
+                    Copyright Rimel 2022. All right reserved
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="sign-up-frame743">
+              <div class="sign-up-frame717">
+                <div class="sign-up-frame716">
+                  <div class="sign-up-frame715">
+                    <div class="sign-up-logo2">
+                      <span class="sign-up-text29 Heading24PXBold">
+                        Exclusive
+                      </span>
+                    </div>
+                    <span class="sign-up-text30 Title20PXMedium">
+                      Subscribe
+                    </span>
+                  </div>
+                  <span class="sign-up-text31 Title16PXRegular">
+                    Get 10% off your first order
+                  </span>
+                </div>
+                <div class="sign-up-send-mail">
+                  <span class="sign-up-text32 Title16PXRegular">
+                    Enter your email
+                  </span>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsendI155"
+                    class="sign-up-iconsend"
+                  />
+                </div>
+              </div>
+              <div class="sign-up-frame713">
+                <span class="sign-up-text33 Title20PXMedium">Support</span>
+                <div class="sign-up-frame712">
+                  <span class="sign-up-text34 Title16PXRegular">
+                    111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.
+                  </span>
+                  <span class="sign-up-text35 Title16PXRegular">
+                    exclusive@gmail.com
+                  </span>
+                  <span class="sign-up-text36 Title16PXRegular">
+                    +88015-88888-9999
+                  </span>
+                </div>
+              </div>
+              <div class="sign-up-frame711">
+                <span class="sign-up-text37 Title20PXMedium">Account</span>
+                <div class="sign-up-frame710">
+                  <span class="sign-up-text38 Title16PXRegular">
+                    My Account
+                  </span>
+                  <span class="sign-up-text39 Title16PXRegular">
+                    Login / Register
+                  </span>
+                  <span class="sign-up-text40 Title16PXRegular">Cart</span>
+                  <span class="sign-up-text41 Title16PXRegular">Wishlist</span>
+                  <span class="sign-up-text42 Title16PXRegular">Shop</span>
+                </div>
+              </div>
+              <div class="sign-up-frame709">
+                <span class="sign-up-text43 Title20PXMedium">Quick Link</span>
+                <div class="sign-up-frame708">
+                  <span class="sign-up-text44 Title16PXRegular">
+                    Privacy Policy
+                  </span>
+                  <span class="sign-up-text45 Title16PXRegular">
+                    Terms Of Use
+                  </span>
+                  <span class="sign-up-text46 Title16PXRegular">FAQ</span>
+                  <span class="sign-up-text47 Title16PXRegular">Contact</span>
+                </div>
+              </div>
+              <div class="sign-up-frame742">
+                <div class="sign-up-frame721">
+                  <span class="sign-up-text48 Title20PXMedium">
+                    Download App
+                  </span>
+                  <div class="sign-up-frame720">
+                    <span class="sign-up-text49 Title12PXMedium">
+                      Save $3 with App New User Only
+                    </span>
+                    <div class="sign-up-frame719">
+                      <div class="sign-up-qr-code">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Qrcode1I155"
+                          class="sign-up-qrcode1"
+                        />
+                      </div>
+                      <div class="sign-up-frame718">
+                        <div class="sign-up-google-play">
+                          <img
+                            src="public/external/pngtransparentgoogleplaystorelogogoogleplayappstori155-bcy-200h.png"
+                            alt="pngtransparentgoogleplaystorelogogoogleplayappstorI155"
+                            class="sign-up-pngtransparentgoogleplaystorelogogoogleplayappstor"
+                          />
+                          <img
+                            src="public/external/vector1i155-cihq.svg"
+                            alt="Vector1I155"
+                            class="sign-up-vector1"
+                          />
+                          <img
+                            src="public/external/vector2i155-iinp.svg"
+                            alt="Vector2I155"
+                            class="sign-up-vector2"
+                          />
+                          <img
+                            src="public/external/vector3i155-b8eb.svg"
+                            alt="Vector3I155"
+                            class="sign-up-vector3"
+                          />
+                          <img
+                            src="public/external/vector4i155-l0nj.svg"
+                            alt="Vector4I155"
+                            class="sign-up-vector4"
+                          />
+                        </div>
+                        <div class="sign-up-app-store">
+                          <img
+                            src="public/external/downloadappstorei155-zo8-200h.png"
+                            alt="downloadappstoreI155"
+                            class="sign-up-downloadappstore"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="sign-up-frame741">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="IconFacebookI155"
+                    class="sign-up-icon-facebook"
+                  />
+                  <div class="sign-up-icon-twitter">
+                    <div class="sign-up-group2">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI155"
+                        class="sign-up-vector7"
+                      />
+                    </div>
+                  </div>
+                  <div class="sign-up-iconinstagram">
+                    <div class="sign-up-group3">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI155"
+                        class="sign-up-vector8"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI155"
+                        class="sign-up-vector9"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI155"
+                        class="sign-up-vector10"
+                      />
+                    </div>
+                  </div>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="IconLinkedinI155"
+                    class="sign-up-icon-linkedin"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

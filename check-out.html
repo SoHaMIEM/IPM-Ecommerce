@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="english">
+  <head>
+    <title>exported project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./check-out.css" rel="stylesheet" />
+
+      <div class="check-out-container">
+        <div class="check-out-check-out">
+          <div class="check-out-top-header">
+            <div class="check-out-frame746">
+              <div class="check-out-frame555">
+                <span class="check-out-text10 Title14PXRegular">
+                  Summer Sale For All Swim Suits And Free Express Delivery - OFF
+                  50%!
+                </span>
+                <span class="check-out-text11">ShopNow</span>
+              </div>
+              <div class="check-out-frame549">
+                <span class="check-out-text12 Title14PXRegular">English</span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="DropDownI193"
+                  class="check-out-drop-down"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="check-out-header1">
+            <div class="check-out-frame556">
+              <div class="check-out-logo1">
+                <span class="check-out-text13 Heading24PXBold">Exclusive</span>
+              </div>
+              <div class="check-out-frame554">
+                <div class="check-out-header2">
+                  <span class="check-out-text14 Title16PXRegular">Home</span>
+                </div>
+                <div class="check-out-header3">
+                  <span class="check-out-text15 Title16PXRegular">Contact</span>
+                </div>
+                <div class="check-out-header4">
+                  <span class="check-out-text16 Title16PXRegular">About</span>
+                </div>
+                <div class="check-out-header5">
+                  <span class="check-out-text17 Title16PXRegular">Sign Up</span>
+                </div>
+              </div>
+            </div>
+            <div class="check-out-frame552">
+              <div class="check-out-search-component-set">
+                <div class="check-out-frame550">
+                  <span class="check-out-text18 Title12PXRegular">
+                    What are you looking for?
+                  </span>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Component2I193"
+                    class="check-out-component2"
+                  />
+                </div>
+              </div>
+              <div class="check-out-frame551">
+                <div class="check-out-wishlist">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="VectorI193"
+                    class="check-out-vector5"
+                  />
+                  <div class="check-out-group10000059311">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse1I193"
+                      class="check-out-ellipse11"
+                    />
+                  </div>
+                </div>
+                <div class="check-out-cart1withbuy">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Cart1I193"
+                    class="check-out-cart1"
+                  />
+                  <div class="check-out-group10000059312">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse1I193"
+                      class="check-out-ellipse12"
+                    />
+                  </div>
+                </div>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="userI193"
+                  class="check-out-user"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="check-out-line31">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line3I193"
+              class="check-out-line32"
+            />
+          </div>
+          <div class="check-out-roadmap">
+            <span class="check-out-text19 Title14PXRegular">Account</span>
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line13I197"
+              class="check-out-line13"
+            />
+            <span class="check-out-text20 Title14PXRegular">My Account</span>
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line14I197"
+              class="check-out-line14"
+            />
+            <span class="check-out-text21 Title14PXRegular">Product</span>
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line15I197"
+              class="check-out-line15"
+            />
+            <span class="check-out-text22 Title14PXRegular">View Cart</span>
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line16I197"
+              class="check-out-line16"
+            />
+            <span class="check-out-text23 Title14PXRegular">CheckOut</span>
+          </div>
+          <div class="check-out-frame753">
+            <span class="check-out-text24 Heading36PXMedium">
+              Billing Details
+            </span>
+          </div>
+          <div class="check-out-frame830">
+            <div class="check-out-frame829">
+              <div class="check-out-frame821">
+                <span class="check-out-text25 Title16PXRegular">
+                  First Name*
+                </span>
+                <div class="check-out-frame8031"></div>
+              </div>
+              <div class="check-out-frame822">
+                <span class="check-out-text26 Title16PXRegular">
+                  Company Name
+                </span>
+                <div class="check-out-frame8032"></div>
+              </div>
+              <div class="check-out-frame823">
+                <span class="check-out-text27 Title16PXRegular">
+                  Street Address*
+                </span>
+                <div class="check-out-frame804"></div>
+              </div>
+              <div class="check-out-frame824">
+                <span class="check-out-text28 Title16PXRegular">
+                  Apartment, floor, etc. (optional)
+                </span>
+                <div class="check-out-frame805"></div>
+              </div>
+              <div class="check-out-frame825">
+                <span class="check-out-text29 Title16PXRegular">
+                  Town/City*
+                </span>
+                <div class="check-out-frame806"></div>
+              </div>
+              <div class="check-out-frame826">
+                <span class="check-out-text30 Title16PXRegular">
+                  Phone Number*
+                </span>
+                <div class="check-out-frame807"></div>
+              </div>
+              <div class="check-out-frame827">
+                <span class="check-out-text31 Title16PXRegular">
+                  Email Address*
+                </span>
+                <div class="check-out-frame808"></div>
+              </div>
+            </div>
+            <div class="check-out-frame828">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="iconcheckbox1974"
+                class="check-out-iconcheckbox"
+              />
+              <span class="check-out-text32 Title16PXRegular">
+                Save this information for faster check-out next time
+              </span>
+            </div>
+          </div>
+          <div class="check-out-footer">
+            <div class="check-out-frame643">
+              <div class="check-out-under-line1">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Line1I197"
+                  class="check-out-line11"
+                />
+              </div>
+              <div class="check-out-frame67">
+                <div class="check-out-frame66">
+                  <div class="check-out-iconcopyright">
+                    <div class="check-out-group1">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI197"
+                        class="check-out-vector6"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI197"
+                        class="check-out-vector7"
+                      />
+                    </div>
+                  </div>
+                  <span class="check-out-text33 Title16PXRegular">
+                    Copyright Rimel 2022. All right reserved
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="check-out-frame743">
+              <div class="check-out-frame717">
+                <div class="check-out-frame716">
+                  <div class="check-out-frame715">
+                    <div class="check-out-logo2">
+                      <span class="check-out-text34 Heading24PXBold">
+                        Exclusive
+                      </span>
+                    </div>
+                    <span class="check-out-text35 Title20PXMedium">
+                      Subscribe
+                    </span>
+                  </div>
+                  <span class="check-out-text36 Title16PXRegular">
+                    Get 10% off your first order
+                  </span>
+                </div>
+                <div class="check-out-send-mail">
+                  <span class="check-out-text37 Title16PXRegular">
+                    Enter your email
+                  </span>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsendI197"
+                    class="check-out-iconsend"
+                  />
+                </div>
+              </div>
+              <div class="check-out-frame713">
+                <span class="check-out-text38 Title20PXMedium">Support</span>
+                <div class="check-out-frame712">
+                  <span class="check-out-text39 Title16PXRegular">
+                    111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.
+                  </span>
+                  <span class="check-out-text40 Title16PXRegular">
+                    exclusive@gmail.com
+                  </span>
+                  <span class="check-out-text41 Title16PXRegular">
+                    +88015-88888-9999
+                  </span>
+                </div>
+              </div>
+              <div class="check-out-frame711">
+                <span class="check-out-text42 Title20PXMedium">Account</span>
+                <div class="check-out-frame710">
+                  <span class="check-out-text43 Title16PXRegular">
+                    My Account
+                  </span>
+                  <span class="check-out-text44 Title16PXRegular">
+                    Login / Register
+                  </span>
+                  <span class="check-out-text45 Title16PXRegular">Cart</span>
+                  <span class="check-out-text46 Title16PXRegular">
+                    Wishlist
+                  </span>
+                  <span class="check-out-text47 Title16PXRegular">Shop</span>
+                </div>
+              </div>
+              <div class="check-out-frame709">
+                <span class="check-out-text48 Title20PXMedium">Quick Link</span>
+                <div class="check-out-frame708">
+                  <span class="check-out-text49 Title16PXRegular">
+                    Privacy Policy
+                  </span>
+                  <span class="check-out-text50 Title16PXRegular">
+                    Terms Of Use
+                  </span>
+                  <span class="check-out-text51 Title16PXRegular">FAQ</span>
+                  <span class="check-out-text52 Title16PXRegular">Contact</span>
+                </div>
+              </div>
+              <div class="check-out-frame742">
+                <div class="check-out-frame721">
+                  <span class="check-out-text53 Title20PXMedium">
+                    Download App
+                  </span>
+                  <div class="check-out-frame720">
+                    <span class="check-out-text54 Title12PXMedium">
+                      Save $3 with App New User Only
+                    </span>
+                    <div class="check-out-frame719">
+                      <div class="check-out-qr-code">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Qrcode1I197"
+                          class="check-out-qrcode1"
+                        />
+                      </div>
+                      <div class="check-out-frame718">
+                        <div class="check-out-google-play">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="pngtransparentgoogleplaystorelogogoogleplayappstorI197"
+                            class="check-out-pngtransparentgoogleplaystorelogogoogleplayappstor"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Vector1I197"
+                            class="check-out-vector1"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Vector2I197"
+                            class="check-out-vector2"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Vector3I197"
+                            class="check-out-vector3"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Vector4I197"
+                            class="check-out-vector4"
+                          />
+                        </div>
+                        <div class="check-out-app-store">
+                          <img
+                            src="public/external/downloadappstorei197-4t3-200h.png"
+                            alt="downloadappstoreI197"
+                            class="check-out-downloadappstore"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="check-out-frame741">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="IconFacebookI197"
+                    class="check-out-icon-facebook"
+                  />
+                  <div class="check-out-icon-twitter">
+                    <div class="check-out-group2">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI197"
+                        class="check-out-vector8"
+                      />
+                    </div>
+                  </div>
+                  <div class="check-out-iconinstagram">
+                    <div class="check-out-group3">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI197"
+                        class="check-out-vector9"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI197"
+                        class="check-out-vector10"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI197"
+                        class="check-out-vector11"
+                      />
+                    </div>
+                  </div>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="IconLinkedinI197"
+                    class="check-out-icon-linkedin"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="check-out-frame836">
+            <div class="check-out-frame813">
+              <div class="check-out-frame812">
+                <div class="check-out-gamepad-cart-small">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="g922500x5001I197"
+                    class="check-out-g922500x5001"
+                  />
+                </div>
+                <div class="check-out-frame809">
+                  <span class="check-out-text55 Title16PXRegular">
+                    LCD Monitor
+                  </span>
+                  <span class="check-out-text56 Title16PXRegular">$650</span>
+                </div>
+              </div>
+              <div class="check-out-frame811">
+                <div class="check-out-monitor-cart-small">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="g27cq4500x5001I197"
+                    class="check-out-g27cq4500x5001"
+                  />
+                </div>
+                <div class="check-out-frame810">
+                  <span class="check-out-text57 Title16PXRegular">
+                    H1 Gamepad
+                  </span>
+                  <span class="check-out-text58 Title16PXRegular">$1100</span>
+                </div>
+              </div>
+            </div>
+            <div class="check-out-frame817">
+              <div class="check-out-frame816">
+                <div class="check-out-frame815">
+                  <div class="check-out-frame814">
+                    <div class="check-out-frame796">
+                      <span class="check-out-text59 Title16PXRegular">
+                        Subtotal:
+                      </span>
+                      <span class="check-out-text60 Title16PXRegular">
+                        $1750
+                      </span>
+                    </div>
+                    <div class="check-out-under-line2">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Line1I197"
+                        class="check-out-line12"
+                      />
+                    </div>
+                  </div>
+                  <div class="check-out-frame795">
+                    <span class="check-out-text61 Title16PXRegular">
+                      Shipping:
+                    </span>
+                    <span class="check-out-text62 Title16PXRegular">Free</span>
+                  </div>
+                </div>
+                <div class="check-out-under-line3">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Line1I197"
+                    class="check-out-line17"
+                  />
+                </div>
+              </div>
+              <div class="check-out-frame794">
+                <span class="check-out-text63 Title16PXRegular">Total:</span>
+                <span class="check-out-text64 Title16PXRegular">$1750</span>
+              </div>
+            </div>
+            <div class="check-out-frame835">
+              <div class="check-out-frame818">
+                <button class="check-out-radio-button1">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse28I197"
+                    class="check-out-ellipse281"
+                  />
+                </button>
+                <span class="check-out-text65 Title16PXRegular">Bank</span>
+              </div>
+              <div class="check-out-frame834">
+                <div class="check-out-bkash">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="image32I197"
+                    class="check-out-image32"
+                  />
+                </div>
+                <div class="check-out-visa">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="image30I197"
+                    class="check-out-image30"
+                  />
+                </div>
+                <div class="check-out-mastercard">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="image31I197"
+                    class="check-out-image31"
+                  />
+                </div>
+                <div class="check-out-nagad">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="image33I197"
+                    class="check-out-image33"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="check-out-frame819">
+              <button class="check-out-radio-button2">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse28I197"
+                  class="check-out-ellipse282"
+                />
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse29I197"
+                  class="check-out-ellipse29"
+                />
+              </button>
+              <span class="check-out-text66 Title16PXRegular">
+                Cash on delivery
+              </span>
+            </div>
+            <div class="check-out-coupon-code">
+              <div class="check-out-frame798">
+                <span class="check-out-text67 Title16PXRegular">
+                  Coupon Code
+                </span>
+              </div>
+              <button class="check-out-button1">
+                <span class="check-out-text68 Title16PXMedium">
+                  Apply Coupon
+                </span>
+              </button>
+            </div>
+            <button class="check-out-button2">
+              <span class="check-out-text69 Title16PXMedium">Place Order</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

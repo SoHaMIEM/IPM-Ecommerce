@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="english">
+  <head>
+    <title>exported project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./account.css" rel="stylesheet" />
+
+      <div class="account-container">
+        <div class="account-account">
+          <div class="account-top-header">
+            <div class="account-frame746">
+              <div class="account-frame555">
+                <span class="account-text10 Title14PXRegular">
+                  Summer Sale For All Swim Suits And Free Express Delivery - OFF
+                  50%!
+                </span>
+                <span class="account-text11">ShopNow</span>
+              </div>
+              <div class="account-frame549">
+                <span class="account-text12 Title14PXRegular">English</span>
+                <img
+                  src="public/external/dropdowni197-0vigv.svg"
+                  alt="DropDownI197"
+                  class="account-drop-down"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="account-header1">
+            <div class="account-frame556">
+              <div class="account-logo1">
+                <span class="account-text13 Heading24PXBold">Exclusive</span>
+              </div>
+              <div class="account-frame554">
+                <div class="account-header2">
+                  <span class="account-text14 Title16PXRegular">Home</span>
+                </div>
+                <div class="account-header3">
+                  <span class="account-text15 Title16PXRegular">Contact</span>
+                </div>
+                <div class="account-header4">
+                  <span class="account-text16 Title16PXRegular">About</span>
+                </div>
+                <div class="account-header5">
+                  <span class="account-text17 Title16PXRegular">Sign Up</span>
+                </div>
+              </div>
+            </div>
+            <div class="account-frame552">
+              <div class="account-search-component-set">
+                <div class="account-frame550">
+                  <span class="account-text18 Title12PXRegular">
+                    What are you looking for?
+                  </span>
+                  <img
+                    src="public/external/component2i197-lhv.svg"
+                    alt="Component2I197"
+                    class="account-component2"
+                  />
+                </div>
+              </div>
+              <div class="account-frame551">
+                <img
+                  src="public/external/wishlisti197-s1i9.svg"
+                  alt="WishlistI197"
+                  class="account-wishlist"
+                />
+                <div class="account-cart1withbuy">
+                  <img
+                    src="public/external/cart1i197-jl6w.svg"
+                    alt="Cart1I197"
+                    class="account-cart1"
+                  />
+                </div>
+                <img
+                  src="public/external/useri197-3dz.svg"
+                  alt="userI197"
+                  class="account-user"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="account-line31">
+            <img
+              src="public/external/line3i197-lcqf.svg"
+              alt="Line3I197"
+              class="account-line32"
+            />
+          </div>
+          <div class="account-roadmap">
+            <span class="account-text19 Title14PXRegular">Home</span>
+            <img
+              src="public/external/line13i197-10o.svg"
+              alt="Line13I197"
+              class="account-line13"
+            />
+            <span class="account-text20 Title14PXRegular">My Account</span>
+          </div>
+          <span class="account-text21 Title14PXRegular">
+            <span class="account-text22">Welcome!</span>
+            <span>Md Rimel</span>
+          </span>
+          <span class="account-text24 Title16PXMedium">Manage My Account</span>
+          <span class="account-text25 Title16PXMedium">My Orders</span>
+          <span class="account-text26 Title16PXMedium">My WishList</span>
+          <div class="account-frame839">
+            <span class="account-text27 Title16PXRegular">My Profile</span>
+            <span class="account-text28 Title16PXRegular">Address Book</span>
+            <span class="account-text29 Title16PXRegular">
+              My Payment Options
+            </span>
+          </div>
+          <div class="account-frame840">
+            <span class="account-text30 Title16PXRegular">My Returns</span>
+            <span class="account-text31 Title16PXRegular">
+              My Cancellations
+            </span>
+          </div>
+          <div class="account-frame838">
+            <span class="account-text32 Title20PXMedium">
+              Edit Your Profile
+            </span>
+            <div class="account-frame848">
+              <div class="account-frame841">
+                <span class="account-text33 Title16PXRegular">First Name</span>
+                <div class="account-placeboxinfo1">
+                  <div class="account-placetoinfobox1"></div>
+                  <span class="account-text34 Title16PXRegular">Md</span>
+                </div>
+              </div>
+              <div class="account-frame842">
+                <span class="account-text35 Title16PXRegular">Last Name</span>
+                <div class="account-placeboxinfo2">
+                  <div class="account-placetoinfobox2"></div>
+                  <span class="account-text36 Title16PXRegular">Rimel</span>
+                </div>
+              </div>
+            </div>
+            <div class="account-frame849">
+              <div class="account-frame843">
+                <span class="account-text37 Title16PXRegular">Email</span>
+                <div class="account-placeboxinfo3">
+                  <div class="account-placetoinfobox3"></div>
+                  <span class="account-text38">rimel1111@gmail.com</span>
+                </div>
+              </div>
+              <div class="account-frame844">
+                <span class="account-text39 Title16PXRegular">Address</span>
+                <div class="account-placeboxinfo4">
+                  <div class="account-placetoinfobox4"></div>
+                  <span class="account-text40 Title16PXRegular">
+                    Kingston, 5236, United State
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="account-frame846">
+              <div class="account-frame845">
+                <span class="account-text41 Title16PXRegular">
+                  Password Changes
+                </span>
+                <div class="account-placeboxinfo5">
+                  <div class="account-placetoinfobox5"></div>
+                  <span class="account-text42 Title16PXRegular">
+                    Current Passwod
+                  </span>
+                </div>
+              </div>
+              <div class="account-placeboxinfo6">
+                <div class="account-placetoinfobox6"></div>
+                <span class="account-text43 Title16PXRegular">New Passwod</span>
+              </div>
+              <div class="account-placeboxinfo7">
+                <div class="account-placetoinfobox7"></div>
+                <span class="account-text44 Title16PXRegular">
+                  Confirm New Passwod
+                </span>
+              </div>
+            </div>
+            <div class="account-frame847">
+              <span class="account-text45 Title16PXRegular">Cancel</span>
+              <button class="account-button">
+                <span class="account-text46 Title16PXMedium">Save Changes</span>
+              </button>
+            </div>
+          </div>
+          <div class="account-footer">
+            <div class="account-frame643">
+              <div class="account-under-line">
+                <img
+                  src="public/external/line1i205-2lx7.svg"
+                  alt="Line1I205"
+                  class="account-line1"
+                />
+              </div>
+              <div class="account-frame67">
+                <div class="account-frame66">
+                  <div class="account-iconcopyright">
+                    <div class="account-group1">
+                      <img
+                        src="public/external/vectori205-idc.svg"
+                        alt="VectorI205"
+                        class="account-vector5"
+                      />
+                      <img
+                        src="public/external/vectori205-hc4q.svg"
+                        alt="VectorI205"
+                        class="account-vector6"
+                      />
+                    </div>
+                  </div>
+                  <span class="account-text47 Title16PXRegular">
+                    Copyright Rimel 2022. All right reserved
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="account-frame743">
+              <div class="account-frame717">
+                <div class="account-frame716">
+                  <div class="account-frame715">
+                    <div class="account-logo2">
+                      <span class="account-text48 Heading24PXBold">
+                        Exclusive
+                      </span>
+                    </div>
+                    <span class="account-text49 Title20PXMedium">
+                      Subscribe
+                    </span>
+                  </div>
+                  <span class="account-text50 Title16PXRegular">
+                    Get 10% off your first order
+                  </span>
+                </div>
+                <div class="account-send-mail">
+                  <span class="account-text51 Title16PXRegular">
+                    Enter your email
+                  </span>
+                  <img
+                    src="public/external/iconsendi205-wk6c.svg"
+                    alt="iconsendI205"
+                    class="account-iconsend"
+                  />
+                </div>
+              </div>
+              <div class="account-frame713">
+                <span class="account-text52 Title20PXMedium">Support</span>
+                <div class="account-frame712">
+                  <span class="account-text53 Title16PXRegular">
+                    111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.
+                  </span>
+                  <span class="account-text54 Title16PXRegular">
+                    exclusive@gmail.com
+                  </span>
+                  <span class="account-text55 Title16PXRegular">
+                    +88015-88888-9999
+                  </span>
+                </div>
+              </div>
+              <div class="account-frame711">
+                <span class="account-text56 Title20PXMedium">Account</span>
+                <div class="account-frame710">
+                  <span class="account-text57 Title16PXRegular">
+                    My Account
+                  </span>
+                  <span class="account-text58 Title16PXRegular">
+                    Login / Register
+                  </span>
+                  <span class="account-text59 Title16PXRegular">Cart</span>
+                  <span class="account-text60 Title16PXRegular">Wishlist</span>
+                  <span class="account-text61 Title16PXRegular">Shop</span>
+                </div>
+              </div>
+              <div class="account-frame709">
+                <span class="account-text62 Title20PXMedium">Quick Link</span>
+                <div class="account-frame708">
+                  <span class="account-text63 Title16PXRegular">
+                    Privacy Policy
+                  </span>
+                  <span class="account-text64 Title16PXRegular">
+                    Terms Of Use
+                  </span>
+                  <span class="account-text65 Title16PXRegular">FAQ</span>
+                  <span class="account-text66 Title16PXRegular">Contact</span>
+                </div>
+              </div>
+              <div class="account-frame742">
+                <div class="account-frame721">
+                  <span class="account-text67 Title20PXMedium">
+                    Download App
+                  </span>
+                  <div class="account-frame720">
+                    <span class="account-text68 Title12PXMedium">
+                      Save $3 with App New User Only
+                    </span>
+                    <div class="account-frame719">
+                      <div class="account-qr-code">
+                        <img
+                          src="public/external/qrcode1i205-2coh-200h.png"
+                          alt="Qrcode1I205"
+                          class="account-qrcode1"
+                        />
+                      </div>
+                      <div class="account-frame718">
+                        <div class="account-google-play">
+                          <img
+                            src="public/external/pngtransparentgoogleplaystorelogogoogleplayappstori205-9amf-200h.png"
+                            alt="pngtransparentgoogleplaystorelogogoogleplayappstorI205"
+                            class="account-pngtransparentgoogleplaystorelogogoogleplayappstor"
+                          />
+                          <img
+                            src="public/external/vector1i205-5xdo.svg"
+                            alt="Vector1I205"
+                            class="account-vector1"
+                          />
+                          <img
+                            src="public/external/vector2i205-gvk.svg"
+                            alt="Vector2I205"
+                            class="account-vector2"
+                          />
+                          <img
+                            src="public/external/vector3i205-gomo.svg"
+                            alt="Vector3I205"
+                            class="account-vector3"
+                          />
+                          <img
+                            src="public/external/vector4i205-nm3a.svg"
+                            alt="Vector4I205"
+                            class="account-vector4"
+                          />
+                        </div>
+                        <div class="account-app-store">
+                          <img
+                            src="public/external/downloadappstorei205-672-200h.png"
+                            alt="downloadappstoreI205"
+                            class="account-downloadappstore"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="account-frame741">
+                  <img
+                    src="public/external/iconfacebooki205-f0rh.svg"
+                    alt="IconFacebookI205"
+                    class="account-icon-facebook"
+                  />
+                  <div class="account-icon-twitter">
+                    <div class="account-group2">
+                      <img
+                        src="public/external/vectori205-qyb.svg"
+                        alt="VectorI205"
+                        class="account-vector7"
+                      />
+                    </div>
+                  </div>
+                  <div class="account-iconinstagram">
+                    <div class="account-group3">
+                      <img
+                        src="public/external/vectori205-i9m.svg"
+                        alt="VectorI205"
+                        class="account-vector8"
+                      />
+                      <img
+                        src="public/external/vectori205-1ts.svg"
+                        alt="VectorI205"
+                        class="account-vector9"
+                      />
+                      <img
+                        src="public/external/vectori205-2ckt.svg"
+                        alt="VectorI205"
+                        class="account-vector10"
+                      />
+                    </div>
+                  </div>
+                  <img
+                    src="public/external/iconlinkedini205-ru8.svg"
+                    alt="IconLinkedinI205"
+                    class="account-icon-linkedin"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

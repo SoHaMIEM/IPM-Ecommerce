@@ -1,0 +1,2846 @@
+<!DOCTYPE html>
+<html lang="english">
+  <head>
+    <title>exported project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./index.css" rel="stylesheet" />
+
+      <div class="e-commerce-home-page-container">
+        <div class="e-commerce-home-page-e-commerce-home-page">
+          <img
+            src="https://play.teleporthq.io/static/svg/default-img.svg"
+            alt="Line56828"
+            class="e-commerce-home-page-line51"
+          />
+          <img
+            src="https://play.teleporthq.io/static/svg/default-img.svg"
+            alt="Line71421"
+            class="e-commerce-home-page-line7"
+          />
+          <img
+            src="https://play.teleporthq.io/static/svg/default-img.svg"
+            alt="Line44524"
+            class="e-commerce-home-page-line4"
+          />
+          <div class="e-commerce-home-page-frame768">
+            <div class="e-commerce-home-page-frame558">
+              <span class="e-commerce-home-page-text100 Title16PXRegular">
+                Woman’s Fashion
+              </span>
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="DropDown4525"
+                class="e-commerce-home-page-drop-down1"
+              />
+            </div>
+            <div class="e-commerce-home-page-frame559">
+              <span class="e-commerce-home-page-text101 Title16PXRegular">
+                Men’s Fashion
+              </span>
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="DropDown4525"
+                class="e-commerce-home-page-drop-down2"
+              />
+            </div>
+            <span class="e-commerce-home-page-text102 Title16PXRegular">
+              Electronics
+            </span>
+            <span class="e-commerce-home-page-text103 Title16PXRegular">
+              Home &amp; Lifestyle
+            </span>
+            <span class="e-commerce-home-page-text104 Title16PXRegular">
+              Medicine
+            </span>
+            <span class="e-commerce-home-page-text105 Title16PXRegular">
+              Sports &amp; Outdoor
+            </span>
+            <span class="e-commerce-home-page-text106 Title16PXRegular">
+              Baby’s &amp; Toys
+            </span>
+            <span class="e-commerce-home-page-text107 Title16PXRegular">
+              Groceries &amp; Pets
+            </span>
+            <span class="e-commerce-home-page-text108 Title16PXRegular">
+              Health &amp; Beauty
+            </span>
+          </div>
+          <div class="e-commerce-home-page-frame560">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="heroendframecvklg0xk3w6elarge24526"
+              class="e-commerce-home-page-heroendframecvklg0xk3w6elarge2"
+            />
+            <div class="e-commerce-home-page-frame563">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="IMAGE1200pxApplegraylogo14526"
+                class="e-commerce-home-page-image1200px-applegraylogo1"
+              />
+              <span class="e-commerce-home-page-text109 Title16PXRegular">
+                iPhone 14 Series
+              </span>
+            </div>
+            <span class="e-commerce-home-page-text110 Heading48PXSemiBold">
+              Up to 10% off Voucher
+            </span>
+            <div class="e-commerce-home-page-frame562">
+              <div class="e-commerce-home-page-frame561">
+                <span class="e-commerce-home-page-text111 Title16PXMedium">
+                  Shop Now
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Line54528"
+                  class="e-commerce-home-page-line52"
+                />
+              </div>
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="iconsarrowright4528"
+                class="e-commerce-home-page-iconsarrowright1"
+              />
+            </div>
+            <div class="e-commerce-home-page-frame883">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse74724"
+                class="e-commerce-home-page-ellipse7"
+              />
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse24529"
+                class="e-commerce-home-page-ellipse2"
+              />
+              <div class="e-commerce-home-page-group1000005940">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse44529"
+                  class="e-commerce-home-page-ellipse4"
+                />
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse54530"
+                  class="e-commerce-home-page-ellipse51"
+                />
+              </div>
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse34529"
+                class="e-commerce-home-page-ellipse3"
+              />
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse64724"
+                class="e-commerce-home-page-ellipse61"
+              />
+            </div>
+          </div>
+          <div class="e-commerce-home-page-frame6011">
+            <span class="e-commerce-home-page-text112 Title16PXMedium">
+              View All Products
+            </span>
+          </div>
+          <div class="e-commerce-home-page-frame600">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Ellipse237912"
+              class="e-commerce-home-page-ellipse23"
+            />
+            <span class="e-commerce-home-page-text113 Heading48PXSemiBold">
+              Enhance Your Music Experience
+            </span>
+            <div class="e-commerce-home-page-frame6012">
+              <div class="e-commerce-home-page-flash-sell-timer1">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse20I851"
+                  class="e-commerce-home-page-ellipse20"
+                />
+                <div class="e-commerce-home-page-frame5831">
+                  <span class="e-commerce-home-page-text114 Title16PXSemibold">
+                    23
+                  </span>
+                  <span class="e-commerce-home-page-text115">Hours</span>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-flash-sell-timer2">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse19I851"
+                  class="e-commerce-home-page-ellipse19"
+                />
+                <div class="e-commerce-home-page-frame5801">
+                  <span class="e-commerce-home-page-text116 Title16PXSemibold">
+                    05
+                  </span>
+                  <span class="e-commerce-home-page-text117">Days</span>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-flash-sell-timer3">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse21I851"
+                  class="e-commerce-home-page-ellipse21"
+                />
+                <div class="e-commerce-home-page-frame584">
+                  <span class="e-commerce-home-page-text118 Title16PXSemibold">
+                    59
+                  </span>
+                  <span class="e-commerce-home-page-text119">Minutes</span>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-flash-sell-timer4">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse22I851"
+                  class="e-commerce-home-page-ellipse22"
+                />
+                <div class="e-commerce-home-page-frame585">
+                  <span class="e-commerce-home-page-text120 Title16PXSemibold">
+                    35
+                  </span>
+                  <span class="e-commerce-home-page-text121">Seconds</span>
+                </div>
+              </div>
+            </div>
+            <button class="e-commerce-home-page-button1">
+              <span class="e-commerce-home-page-text122 Title16PXMedium">
+                Buy Now!
+              </span>
+            </button>
+            <span class="e-commerce-home-page-text123 Title16PXSemibold">
+              Categories
+            </span>
+            <div class="e-commerce-home-page-frame694">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="JBLBOOMBOX2HERO020x1117911"
+                class="e-commerce-home-page-jblboombox2hero020x111"
+              />
+            </div>
+          </div>
+          <div class="e-commerce-home-page-frame728">
+            <div class="e-commerce-home-page-frame727">
+              <div class="e-commerce-home-page-frame725">
+                <div class="e-commerce-home-page-frame626">
+                  <div class="e-commerce-home-page-frame625">
+                    <div class="e-commerce-home-page-rectangle181">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Rectangle17I952"
+                        class="e-commerce-home-page-rectangle171"
+                      />
+                    </div>
+                    <span
+                      class="e-commerce-home-page-text124 Title16PXSemibold"
+                    >
+                      Today’s
+                    </span>
+                  </div>
+                  <span
+                    class="e-commerce-home-page-text125 Heading36PXSemiBold"
+                  >
+                    Flash Sales
+                  </span>
+                </div>
+                <div class="e-commerce-home-page-group1000005937">
+                  <div class="e-commerce-home-page-frame5802">
+                    <span class="e-commerce-home-page-text126 Title12PXMedium">
+                      Days
+                    </span>
+                    <span class="e-commerce-home-page-text127 Heading32PXBold">
+                      03
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame581">
+                    <span class="e-commerce-home-page-text128 Title12PXMedium">
+                      Hours
+                    </span>
+                    <span class="e-commerce-home-page-text129 Heading32PXBold">
+                      23
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame582">
+                    <span class="e-commerce-home-page-text130 Title12PXMedium">
+                      Minutes
+                    </span>
+                    <span class="e-commerce-home-page-text131 Heading32PXBold">
+                      19
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame5832">
+                    <span class="e-commerce-home-page-text132 Title12PXMedium">
+                      Seconds
+                    </span>
+                    <span class="e-commerce-home-page-text133 Heading32PXBold">
+                      56
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-semiclone1">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse17I302"
+                      class="e-commerce-home-page-ellipse171"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse18I302"
+                      class="e-commerce-home-page-ellipse181"
+                    />
+                  </div>
+                  <div class="e-commerce-home-page-semiclone2">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse17I302"
+                      class="e-commerce-home-page-ellipse172"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse18I302"
+                      class="e-commerce-home-page-ellipse182"
+                    />
+                  </div>
+                  <div class="e-commerce-home-page-semiclone3">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse17I302"
+                      class="e-commerce-home-page-ellipse173"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse18I302"
+                      class="e-commerce-home-page-ellipse183"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame726">
+                <div class="e-commerce-home-page-fill-with-left-arrow1">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse15I612"
+                    class="e-commerce-home-page-ellipse151"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsarrowleftI612"
+                    class="e-commerce-home-page-iconsarrowleft1"
+                  />
+                </div>
+                <div class="e-commerce-home-page-fillwith-right-arrow1">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse16I612"
+                    class="e-commerce-home-page-ellipse161"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsarrowrightI612"
+                    class="e-commerce-home-page-iconsarrowright2"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="e-commerce-home-page-frame577">
+              <div class="e-commerce-home-page-cart-with-flat-discount1">
+                <div class="e-commerce-home-page-frame5701">
+                  <div class="e-commerce-home-page-discountpercent1">
+                    <span class="e-commerce-home-page-text134 Title12PXRegular">
+                      -40%
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame5751">
+                    <div class="e-commerce-home-page-fill-heart10">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Ellipse12I612"
+                        class="e-commerce-home-page-ellipse1210"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="heartsmallI612"
+                        class="e-commerce-home-page-heartsmall10"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye10">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Ellipse13I612"
+                        class="e-commerce-home-page-ellipse1310"
+                      />
+                      <div class="e-commerce-home-page-quick-view10">
+                        <div class="e-commerce-home-page-group10">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector10"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector11"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame611">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="g922500x5001I612"
+                      class="e-commerce-home-page-g922500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56910">
+                  <span class="e-commerce-home-page-text135 Title16PXMedium">
+                    HAVIT HV-G92 Gamepad
+                  </span>
+                  <div class="e-commerce-home-page-frame56710">
+                    <span class="e-commerce-home-page-text136 Title16PXMedium">
+                      $120
+                    </span>
+                    <span class="e-commerce-home-page-text137">$160</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56610">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FivestarI612"
+                      class="e-commerce-home-page-fivestar1"
+                    />
+                    <span
+                      class="e-commerce-home-page-text138 Title14PXSemibold"
+                    >
+                      (88)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart-with-flat-discount2">
+                <div class="e-commerce-home-page-frame5702">
+                  <div class="e-commerce-home-page-discountpercent2">
+                    <span class="e-commerce-home-page-text139 Title12PXRegular">
+                      -35%
+                    </span>
+                  </div>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Rectangle15I612"
+                    class="e-commerce-home-page-rectangle151"
+                  />
+                  <span class="e-commerce-home-page-text140 Title16PXMedium">
+                    Add To Cart
+                  </span>
+                  <div class="e-commerce-home-page-frame5752">
+                    <div class="e-commerce-home-page-fill-heart11">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Ellipse12I612"
+                        class="e-commerce-home-page-ellipse1211"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="heartsmallI612"
+                        class="e-commerce-home-page-heartsmall11"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye11">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Ellipse13I612"
+                        class="e-commerce-home-page-ellipse1311"
+                      />
+                      <div class="e-commerce-home-page-quick-view11">
+                        <div class="e-commerce-home-page-group11">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector12"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector13"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame6121">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="ak90001500x5001I612"
+                      class="e-commerce-home-page-ak90001500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56911">
+                  <span class="e-commerce-home-page-text141 Title16PXMedium">
+                    AK-900 Wired Keyboard
+                  </span>
+                  <div class="e-commerce-home-page-frame56711">
+                    <span class="e-commerce-home-page-text142 Title16PXMedium">
+                      $960
+                    </span>
+                    <span class="e-commerce-home-page-text143">$1160</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56611">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourStarI612"
+                      class="e-commerce-home-page-four-star1"
+                    />
+                    <span
+                      class="e-commerce-home-page-text144 Title14PXSemibold"
+                    >
+                      (75)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart-with-flat-discount3">
+                <div class="e-commerce-home-page-frame5703">
+                  <div class="e-commerce-home-page-discountpercent3">
+                    <span class="e-commerce-home-page-text145 Title12PXRegular">
+                      -30%
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame5753">
+                    <div class="e-commerce-home-page-fill-heart12">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Ellipse12I612"
+                        class="e-commerce-home-page-ellipse1212"
+                      />
+                      <img
+                        src="public/external/heartsmalli612-j8kj.svg"
+                        alt="heartsmallI612"
+                        class="e-commerce-home-page-heartsmall12"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye12">
+                      <img
+                        src="public/external/ellipse13i612-p9ki-200h.png"
+                        alt="Ellipse13I612"
+                        class="e-commerce-home-page-ellipse1312"
+                      />
+                      <div class="e-commerce-home-page-quick-view12">
+                        <div class="e-commerce-home-page-group12">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector14"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector15"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame613">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="g27cq4500x5001I612"
+                      class="e-commerce-home-page-g27cq4500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56912">
+                  <span class="e-commerce-home-page-text146 Title16PXMedium">
+                    IPS LCD Gaming Monitor
+                  </span>
+                  <div class="e-commerce-home-page-frame56712">
+                    <span class="e-commerce-home-page-text147 Title16PXMedium">
+                      $370
+                    </span>
+                    <span class="e-commerce-home-page-text148">$400</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56612">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FivestarI612"
+                      class="e-commerce-home-page-fivestar2"
+                    />
+                    <span
+                      class="e-commerce-home-page-text149 Title14PXSemibold"
+                    >
+                      (99)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart-with-flat-discount4">
+                <div class="e-commerce-home-page-frame5704">
+                  <div class="e-commerce-home-page-discountpercent4">
+                    <span class="e-commerce-home-page-text150 Title12PXRegular">
+                      -25%
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame5754">
+                    <div class="e-commerce-home-page-fill-heart13">
+                      <img
+                        src="public/external/ellipse12i612-xxrq-200h.png"
+                        alt="Ellipse12I612"
+                        class="e-commerce-home-page-ellipse1213"
+                      />
+                      <img
+                        src="public/external/heartsmalli612-k58m.svg"
+                        alt="heartsmallI612"
+                        class="e-commerce-home-page-heartsmall13"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye13">
+                      <img
+                        src="public/external/ellipse13i612-u53h-200h.png"
+                        alt="Ellipse13I612"
+                        class="e-commerce-home-page-ellipse1313"
+                      />
+                      <div class="e-commerce-home-page-quick-view13">
+                        <div class="e-commerce-home-page-group13">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector16"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI612"
+                            class="e-commerce-home-page-vector17"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame6141">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="sammoghadamkhamsehkvmdsTrGOBMunsplash1I612"
+                      class="e-commerce-home-page-sammoghadamkhamsehkvmds-tr-gob-munsplash11"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56913">
+                  <span class="e-commerce-home-page-text151 Title16PXMedium">
+                    S-Series Comfort Chair
+                  </span>
+                  <div class="e-commerce-home-page-frame56713">
+                    <span class="e-commerce-home-page-text152 Title16PXMedium">
+                      $375
+                    </span>
+                    <span class="e-commerce-home-page-text153">$400</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56613">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourHalfStarI612"
+                      class="e-commerce-home-page-four-half-star1"
+                    />
+                    <span
+                      class="e-commerce-home-page-text154 Title14PXSemibold"
+                    >
+                      (99)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart-with-flat-discount5">
+                <div class="e-commerce-home-page-frame5705">
+                  <div class="e-commerce-home-page-discountpercent5">
+                    <span class="e-commerce-home-page-text155 Title12PXRegular">
+                      -25%
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame5755">
+                    <div class="e-commerce-home-page-fill-heart14">
+                      <img
+                        src="public/external/ellipse12i612-5ioe-200h.png"
+                        alt="Ellipse12I612"
+                        class="e-commerce-home-page-ellipse1214"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye14">
+                      <img
+                        src="public/external/ellipse13i612-37-200h.png"
+                        alt="Ellipse13I612"
+                        class="e-commerce-home-page-ellipse1314"
+                      />
+                      <div class="e-commerce-home-page-quick-view14">
+                        <div class="e-commerce-home-page-group14"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame6142">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="sammoghadamkhamsehkvmdsTrGOBMunsplash1I612"
+                      class="e-commerce-home-page-sammoghadamkhamsehkvmds-tr-gob-munsplash12"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56914">
+                  <span class="e-commerce-home-page-text156 Title16PXMedium">
+                    S-Series Comfort Chair
+                  </span>
+                  <div class="e-commerce-home-page-frame56714">
+                    <span class="e-commerce-home-page-text157 Title16PXMedium">
+                      $375
+                    </span>
+                    <span class="e-commerce-home-page-text158">$400</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56614">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourHalfStarI612"
+                      class="e-commerce-home-page-four-half-star2"
+                    />
+                    <span
+                      class="e-commerce-home-page-text159 Title14PXSemibold"
+                    >
+                      (99)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart-with-flat-discount6">
+                <div class="e-commerce-home-page-frame5706">
+                  <div class="e-commerce-home-page-discountpercent6">
+                    <span class="e-commerce-home-page-text160 Title12PXRegular">
+                      -25%
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame5756">
+                    <div class="e-commerce-home-page-fill-heart15">
+                      <img
+                        src="public/external/ellipse12i262-w46o-200h.png"
+                        alt="Ellipse12I262"
+                        class="e-commerce-home-page-ellipse1215"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye15">
+                      <img
+                        src="public/external/ellipse13i262-nnh5-200h.png"
+                        alt="Ellipse13I262"
+                        class="e-commerce-home-page-ellipse1315"
+                      />
+                      <div class="e-commerce-home-page-quick-view15">
+                        <div class="e-commerce-home-page-group15"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame6143">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="sammoghadamkhamsehkvmdsTrGOBMunsplash1I262"
+                      class="e-commerce-home-page-sammoghadamkhamsehkvmds-tr-gob-munsplash13"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56915">
+                  <span class="e-commerce-home-page-text161 Title16PXMedium">
+                    S-Series Comfort Chair
+                  </span>
+                  <div class="e-commerce-home-page-frame56715">
+                    <span class="e-commerce-home-page-text162 Title16PXMedium">
+                      $375
+                    </span>
+                    <span class="e-commerce-home-page-text163">$400</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56615">
+                    <span
+                      class="e-commerce-home-page-text164 Title14PXSemibold"
+                    >
+                      (99)
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-frame730">
+            <div class="e-commerce-home-page-frame729">
+              <div class="e-commerce-home-page-frame624">
+                <div class="e-commerce-home-page-frame623">
+                  <div class="e-commerce-home-page-rectangle182">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Rectangle17I952"
+                      class="e-commerce-home-page-rectangle172"
+                    />
+                  </div>
+                  <span class="e-commerce-home-page-text165 Title16PXSemibold">
+                    Categories
+                  </span>
+                </div>
+                <span class="e-commerce-home-page-text166 Heading36PXSemiBold">
+                  Browse By Category
+                </span>
+              </div>
+              <div class="e-commerce-home-page-frame615">
+                <div class="e-commerce-home-page-fill-with-left-arrow2">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse15I796"
+                    class="e-commerce-home-page-ellipse152"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsarrowleftI796"
+                    class="e-commerce-home-page-iconsarrowleft2"
+                  />
+                </div>
+                <div class="e-commerce-home-page-fillwith-right-arrow2">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse16I796"
+                    class="e-commerce-home-page-ellipse162"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsarrowrightI796"
+                    class="e-commerce-home-page-iconsarrowright3"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="e-commerce-home-page-frame597">
+              <div class="e-commerce-home-page-category-phone1">
+                <span class="e-commerce-home-page-text167 Title16PXRegular">
+                  Phones
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryCellPhoneI851"
+                  class="e-commerce-home-page-category-cell-phone"
+                />
+              </div>
+              <div class="e-commerce-home-page-category-phone2">
+                <span class="e-commerce-home-page-text168 Title16PXRegular">
+                  Computers
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryComputerI851"
+                  class="e-commerce-home-page-category-computer"
+                />
+              </div>
+              <div class="e-commerce-home-page-category-phone3">
+                <span class="e-commerce-home-page-text169 Title16PXRegular">
+                  SmartWatch
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategorySmartWatchI851"
+                  class="e-commerce-home-page-category-smart-watch"
+                />
+              </div>
+              <div class="e-commerce-home-page-category-phone4">
+                <span class="e-commerce-home-page-text170 Title16PXRegular">
+                  Camera
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryCameraI262"
+                  class="e-commerce-home-page-category-camera"
+                />
+              </div>
+              <div class="e-commerce-home-page-category-phone5">
+                <span class="e-commerce-home-page-text171 Title16PXRegular">
+                  HeadPhones
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryHeadphoneI851"
+                  class="e-commerce-home-page-category-headphone"
+                />
+              </div>
+              <div class="e-commerce-home-page-category-phone6">
+                <span class="e-commerce-home-page-text172 Title16PXRegular">
+                  Gaming
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryGamepadI851"
+                  class="e-commerce-home-page-category-gamepad"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-frame732">
+            <div class="e-commerce-home-page-frame731">
+              <div class="e-commerce-home-page-frame621">
+                <div class="e-commerce-home-page-frame620">
+                  <div class="e-commerce-home-page-rectangle183">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Rectangle17I952"
+                      class="e-commerce-home-page-rectangle173"
+                    />
+                  </div>
+                  <span class="e-commerce-home-page-text173 Title16PXSemibold">
+                    This Month
+                  </span>
+                </div>
+                <span class="e-commerce-home-page-text174 Heading36PXSemiBold">
+                  Best Selling Products
+                </span>
+              </div>
+              <button class="e-commerce-home-page-button2">
+                <span class="e-commerce-home-page-text175 Title16PXMedium">
+                  View All
+                </span>
+              </button>
+            </div>
+            <div class="e-commerce-home-page-frame603">
+              <div class="e-commerce-home-page-cart10">
+                <div class="e-commerce-home-page-cart11">
+                  <div class="e-commerce-home-page-frame56810">
+                    <div class="e-commerce-home-page-fill-heart16">
+                      <img
+                        src="public/external/ellipse12i799-d56p-200h.png"
+                        alt="Ellipse12I799"
+                        class="e-commerce-home-page-ellipse1216"
+                      />
+                      <img
+                        src="public/external/heartsmalli799-jgbb.svg"
+                        alt="heartsmallI799"
+                        class="e-commerce-home-page-heartsmall14"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye16">
+                      <img
+                        src="public/external/ellipse13i799-dp3a-200h.png"
+                        alt="Ellipse13I799"
+                        class="e-commerce-home-page-ellipse1316"
+                      />
+                      <div class="e-commerce-home-page-quick-view16">
+                        <div class="e-commerce-home-page-group16">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI799"
+                            class="e-commerce-home-page-vector18"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI799"
+                            class="e-commerce-home-page-vector19"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame605">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="IMAGE672462ZAH9D56260021000000LightTheNorthFacexGuI799"
+                      class="e-commerce-home-page-image672462zah9d56260021000000-light-the-north-facex-gu"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56916">
+                  <span class="e-commerce-home-page-text176 Title16PXMedium">
+                    The north coat
+                  </span>
+                  <div class="e-commerce-home-page-frame56716">
+                    <span class="e-commerce-home-page-text177 Title16PXMedium">
+                      $260
+                    </span>
+                    <span class="e-commerce-home-page-text178">$360</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56616">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FivestarI799"
+                      class="e-commerce-home-page-fivestar3"
+                    />
+                    <span
+                      class="e-commerce-home-page-text179 Title14PXSemibold"
+                    >
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart12">
+                <div class="e-commerce-home-page-cart13">
+                  <div class="e-commerce-home-page-frame56811">
+                    <div class="e-commerce-home-page-fill-heart17">
+                      <img
+                        src="public/external/ellipse12i797-7eo6-200h.png"
+                        alt="Ellipse12I797"
+                        class="e-commerce-home-page-ellipse1217"
+                      />
+                      <img
+                        src="public/external/heartsmalli797-3cuk.svg"
+                        alt="heartsmallI797"
+                        class="e-commerce-home-page-heartsmall15"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye17">
+                      <img
+                        src="public/external/ellipse13i797-8e0j-200h.png"
+                        alt="Ellipse13I797"
+                        class="e-commerce-home-page-ellipse1317"
+                      />
+                      <div class="e-commerce-home-page-quick-view17">
+                        <div class="e-commerce-home-page-group17">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI797"
+                            class="e-commerce-home-page-vector20"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="VectorI797"
+                            class="e-commerce-home-page-vector21"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame606">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="IMAGE5479539C2ST87460010820000LightGucciSavoymediuI797"
+                      class="e-commerce-home-page-image5479539c2st87460010820000-light-gucci-savoymediu"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56917">
+                  <span class="e-commerce-home-page-text180 Title16PXMedium">
+                    Gucci duffle bag
+                  </span>
+                  <div class="e-commerce-home-page-frame56717">
+                    <span class="e-commerce-home-page-text181 Title16PXMedium">
+                      $960
+                    </span>
+                    <span class="e-commerce-home-page-text182">$1160</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56617">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourHalfStarI797"
+                      class="e-commerce-home-page-four-half-star3"
+                    />
+                    <span
+                      class="e-commerce-home-page-text183 Title14PXSemibold"
+                    >
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart14">
+                <div class="e-commerce-home-page-cart15">
+                  <div class="e-commerce-home-page-frame56812">
+                    <div class="e-commerce-home-page-fill-heart18">
+                      <img
+                        src="public/external/ellipse12i799-r6qw-200h.png"
+                        alt="Ellipse12I799"
+                        class="e-commerce-home-page-ellipse1218"
+                      />
+                      <img
+                        src="public/external/heartsmalli799-ffl.svg"
+                        alt="heartsmallI799"
+                        class="e-commerce-home-page-heartsmall16"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye18">
+                      <img
+                        src="public/external/ellipse13i799-a0w-200h.png"
+                        alt="Ellipse13I799"
+                        class="e-commerce-home-page-ellipse1318"
+                      />
+                      <div class="e-commerce-home-page-quick-view18">
+                        <div class="e-commerce-home-page-group18">
+                          <img
+                            src="public/external/vectori799-e2t6.svg"
+                            alt="VectorI799"
+                            class="e-commerce-home-page-vector22"
+                          />
+                          <img
+                            src="public/external/vectori799-cjhl.svg"
+                            alt="VectorI799"
+                            class="e-commerce-home-page-vector23"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame610">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="gammaxxl240argb1500x5001I799"
+                      class="e-commerce-home-page-gammaxxl240argb1500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56918">
+                  <span class="e-commerce-home-page-text184 Title16PXMedium">
+                    RGB liquid CPU Cooler
+                  </span>
+                  <div class="e-commerce-home-page-frame56718">
+                    <span class="e-commerce-home-page-text185 Title16PXMedium">
+                      $160
+                    </span>
+                    <span class="e-commerce-home-page-text186">$170</span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56618">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourHalfStarI799"
+                      class="e-commerce-home-page-four-half-star4"
+                    />
+                    <span
+                      class="e-commerce-home-page-text187 Title14PXSemibold"
+                    >
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-cart16">
+                <div class="e-commerce-home-page-cart17">
+                  <div class="e-commerce-home-page-frame56813">
+                    <div class="e-commerce-home-page-fill-heart19">
+                      <img
+                        src="public/external/ellipse12i791-nw0c-200h.png"
+                        alt="Ellipse12I791"
+                        class="e-commerce-home-page-ellipse1219"
+                      />
+                      <img
+                        src="public/external/heartsmalli791-s144.svg"
+                        alt="heartsmallI791"
+                        class="e-commerce-home-page-heartsmall17"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-fill-eye19">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Ellipse13I791"
+                        class="e-commerce-home-page-ellipse1319"
+                      />
+                      <div class="e-commerce-home-page-quick-view19">
+                        <div class="e-commerce-home-page-group19">
+                          <img
+                            src="public/external/vectori791-4xpeh.svg"
+                            alt="VectorI791"
+                            class="e-commerce-home-page-vector24"
+                          />
+                          <img
+                            src="public/external/vectori791-deya.svg"
+                            alt="VectorI791"
+                            class="e-commerce-home-page-vector25"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame6122">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="sammoghadamkhamsehL7MQsHlaUunsplash1I791"
+                      class="e-commerce-home-page-sammoghadamkhamseh-l7m-qs-hla-uunsplash1"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame56919">
+                  <span class="e-commerce-home-page-text188 Title16PXMedium">
+                    Small BookSelf
+                  </span>
+                  <div class="e-commerce-home-page-frame56719">
+                    <span class="e-commerce-home-page-text189 Title16PXMedium">
+                      $360
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame56619">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FivestarI791"
+                      class="e-commerce-home-page-fivestar4"
+                    />
+                    <span
+                      class="e-commerce-home-page-text190 Title14PXSemibold"
+                    >
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-frame736">
+            <div class="e-commerce-home-page-frame735">
+              <div class="e-commerce-home-page-frame733">
+                <div class="e-commerce-home-page-frame6221">
+                  <div class="e-commerce-home-page-frame6191">
+                    <div class="e-commerce-home-page-rectangle184">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Rectangle17I952"
+                        class="e-commerce-home-page-rectangle174"
+                      />
+                    </div>
+                    <span
+                      class="e-commerce-home-page-text191 Title16PXSemibold"
+                    >
+                      Our Products
+                    </span>
+                  </div>
+                  <span
+                    class="e-commerce-home-page-text192 Heading36PXSemiBold"
+                  >
+                    Explore Our Products
+                  </span>
+                </div>
+                <div class="e-commerce-home-page-frame616">
+                  <div class="e-commerce-home-page-fill-with-left-arrow3">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse15I912"
+                      class="e-commerce-home-page-ellipse153"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="iconsarrowleftI912"
+                      class="e-commerce-home-page-iconsarrowleft3"
+                    />
+                  </div>
+                  <div class="e-commerce-home-page-fillwith-right-arrow3">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse16I912"
+                      class="e-commerce-home-page-ellipse163"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="iconsarrowrightI912"
+                      class="e-commerce-home-page-iconsarrowright4"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame734">
+                <div class="e-commerce-home-page-frame617">
+                  <div class="e-commerce-home-page-cart18">
+                    <div class="e-commerce-home-page-cart19">
+                      <div class="e-commerce-home-page-frame56814">
+                        <div class="e-commerce-home-page-fill-heart20">
+                          <img
+                            src="public/external/ellipse12i891-ysk-200h.png"
+                            alt="Ellipse12I891"
+                            class="e-commerce-home-page-ellipse1220"
+                          />
+                          <img
+                            src="public/external/heartsmalli891-o6a.svg"
+                            alt="heartsmallI891"
+                            class="e-commerce-home-page-heartsmall18"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye20">
+                          <img
+                            src="public/external/ellipse13i891-jsdp-200h.png"
+                            alt="Ellipse13I891"
+                            class="e-commerce-home-page-ellipse1320"
+                          />
+                          <div class="e-commerce-home-page-quick-view20">
+                            <div class="e-commerce-home-page-group20">
+                              <img
+                                src="public/external/vectori891-yn7k.svg"
+                                alt="VectorI891"
+                                class="e-commerce-home-page-vector26"
+                              />
+                              <img
+                                src="public/external/vectori891-rt1c.svg"
+                                alt="VectorI891"
+                                class="e-commerce-home-page-vector27"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-frame6041">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="IMAGE71RdoeXxtrL1I891"
+                          class="e-commerce-home-page-image71-rdoe-xxtr-l1"
+                        />
+                      </div>
+                    </div>
+                    <div class="e-commerce-home-page-frame5741">
+                      <span
+                        class="e-commerce-home-page-text193 Title16PXMedium"
+                      >
+                        Breed Dry Dog Food
+                      </span>
+                      <div class="e-commerce-home-page-frame5731">
+                        <div class="e-commerce-home-page-frame56720">
+                          <span
+                            class="e-commerce-home-page-text194 Title16PXMedium"
+                          >
+                            $100
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56620">
+                          <img
+                            src="public/external/threestari891-0f8i.svg"
+                            alt="ThreeStarI891"
+                            class="e-commerce-home-page-three-star"
+                          />
+                          <span
+                            class="e-commerce-home-page-text195 Title14PXSemibold"
+                          >
+                            (35)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-cart20">
+                    <div class="e-commerce-home-page-cart21">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Rectangle15I891"
+                        class="e-commerce-home-page-rectangle152"
+                      />
+                      <span
+                        class="e-commerce-home-page-text196 Title16PXMedium"
+                      >
+                        Add To Cart
+                      </span>
+                      <div class="e-commerce-home-page-frame56815">
+                        <div class="e-commerce-home-page-fill-heart21">
+                          <img
+                            src="public/external/ellipse12i891-irna-200h.png"
+                            alt="Ellipse12I891"
+                            class="e-commerce-home-page-ellipse1221"
+                          />
+                          <img
+                            src="public/external/heartsmalli891-cql6.svg"
+                            alt="heartsmallI891"
+                            class="e-commerce-home-page-heartsmall19"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye21">
+                          <img
+                            src="public/external/ellipse13i891-p00w-200h.png"
+                            alt="Ellipse13I891"
+                            class="e-commerce-home-page-ellipse1321"
+                          />
+                          <div class="e-commerce-home-page-quick-view21">
+                            <div class="e-commerce-home-page-group21">
+                              <img
+                                src="public/external/vectori891-3wxj.svg"
+                                alt="VectorI891"
+                                class="e-commerce-home-page-vector28"
+                              />
+                              <img
+                                src="public/external/vectori891-qs7l.svg"
+                                alt="VectorI891"
+                                class="e-commerce-home-page-vector29"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-frame6042">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="eos250d03500x5001I891"
+                          class="e-commerce-home-page-eos250d03500x5001"
+                        />
+                      </div>
+                    </div>
+                    <div class="e-commerce-home-page-frame5742">
+                      <span
+                        class="e-commerce-home-page-text197 Title16PXMedium"
+                      >
+                        CANON EOS DSLR Camera
+                      </span>
+                      <div class="e-commerce-home-page-frame5732">
+                        <div class="e-commerce-home-page-frame56721">
+                          <span
+                            class="e-commerce-home-page-text198 Title16PXMedium"
+                          >
+                            $360
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56621">
+                          <img
+                            src="public/external/fourstari891-npd.svg"
+                            alt="FourStarI891"
+                            class="e-commerce-home-page-four-star2"
+                          />
+                          <span
+                            class="e-commerce-home-page-text199 Title14PXSemibold"
+                          >
+                            (95)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-cart22">
+                    <div class="e-commerce-home-page-cart23">
+                      <div class="e-commerce-home-page-frame56816">
+                        <div class="e-commerce-home-page-fill-heart22">
+                          <img
+                            src="public/external/ellipse12i911-rugl-200h.png"
+                            alt="Ellipse12I911"
+                            class="e-commerce-home-page-ellipse1222"
+                          />
+                          <img
+                            src="public/external/heartsmalli911-u6gd.svg"
+                            alt="heartsmallI911"
+                            class="e-commerce-home-page-heartsmall20"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye22">
+                          <img
+                            src="public/external/ellipse13i911-boz-200h.png"
+                            alt="Ellipse13I911"
+                            class="e-commerce-home-page-ellipse1322"
+                          />
+                          <div class="e-commerce-home-page-quick-view22">
+                            <div class="e-commerce-home-page-group22">
+                              <img
+                                src="public/external/vectori911-mh8x.svg"
+                                alt="VectorI911"
+                                class="e-commerce-home-page-vector30"
+                              />
+                              <img
+                                src="public/external/vectori911-299n.svg"
+                                alt="VectorI911"
+                                class="e-commerce-home-page-vector31"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-frame6043">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="ideapadgaming3i01500x5001I911"
+                          class="e-commerce-home-page-ideapadgaming3i01500x5001"
+                        />
+                      </div>
+                    </div>
+                    <div class="e-commerce-home-page-frame5743">
+                      <span
+                        class="e-commerce-home-page-text200 Title16PXMedium"
+                      >
+                        ASUS FHD Gaming Laptop
+                      </span>
+                      <div class="e-commerce-home-page-frame5733">
+                        <div class="e-commerce-home-page-frame56722">
+                          <span
+                            class="e-commerce-home-page-text201 Title16PXMedium"
+                          >
+                            $700
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56622">
+                          <img
+                            src="public/external/fivestari911-nh3v.svg"
+                            alt="FivestarI911"
+                            class="e-commerce-home-page-fivestar5"
+                          />
+                          <span
+                            class="e-commerce-home-page-text202 Title14PXSemibold"
+                          >
+                            (325)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="e-commerce-home-page-cart-with-flat-discount-cart-with-flat-discount-cart-with-fl"
+                  >
+                    <div class="e-commerce-home-page-cart24">
+                      <div class="e-commerce-home-page-frame56817">
+                        <div class="e-commerce-home-page-fill-heart23">
+                          <img
+                            src="public/external/ellipse12i912-3jzd-200h.png"
+                            alt="Ellipse12I912"
+                            class="e-commerce-home-page-ellipse1223"
+                          />
+                          <img
+                            src="public/external/heartsmalli912-qs1.svg"
+                            alt="heartsmallI912"
+                            class="e-commerce-home-page-heartsmall21"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye23">
+                          <img
+                            src="public/external/ellipse13i912-1u8m-200h.png"
+                            alt="Ellipse13I912"
+                            class="e-commerce-home-page-ellipse1323"
+                          />
+                          <div class="e-commerce-home-page-quick-view23">
+                            <div class="e-commerce-home-page-group23">
+                              <img
+                                src="public/external/vectori912-ulg.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector32"
+                              />
+                              <img
+                                src="public/external/vectori912-63ca.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector33"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-frame6044"></div>
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="curologyj7pKVQrTUsMunsplash19124"
+                        class="e-commerce-home-page-curologyj7p-kv-qr-t-us-munsplash1"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-frame5744">
+                      <span
+                        class="e-commerce-home-page-text203 Title16PXMedium"
+                      >
+                        Curology Product Set
+                      </span>
+                      <div class="e-commerce-home-page-frame5734">
+                        <div class="e-commerce-home-page-frame56723">
+                          <span
+                            class="e-commerce-home-page-text204 Title16PXMedium"
+                          >
+                            $500
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56623">
+                          <img
+                            src="public/external/fourstar9124-sy7d.svg"
+                            alt="FourStar9124"
+                            class="e-commerce-home-page-four-star3"
+                          />
+                          <span
+                            class="e-commerce-home-page-text205 Title14PXSemibold"
+                          >
+                            (145)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame618">
+                  <div class="e-commerce-home-page-cart25">
+                    <div class="e-commerce-home-page-cart26">
+                      <div class="e-commerce-home-page-frame56818">
+                        <div class="e-commerce-home-page-fill-heart24">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse12I911"
+                            class="e-commerce-home-page-ellipse1224"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="heartsmallI911"
+                            class="e-commerce-home-page-heartsmall22"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye24">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse13I911"
+                            class="e-commerce-home-page-ellipse1324"
+                          />
+                          <div class="e-commerce-home-page-quick-view24">
+                            <div class="e-commerce-home-page-group24">
+                              <img
+                                src="public/external/vectori911-4du.svg"
+                                alt="VectorI911"
+                                class="e-commerce-home-page-vector34"
+                              />
+                              <img
+                                src="public/external/vectori911-j8ed.svg"
+                                alt="VectorI911"
+                                class="e-commerce-home-page-vector35"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <button class="e-commerce-home-page-new-button1">
+                        <span
+                          class="e-commerce-home-page-text206 Title12PXRegular"
+                        >
+                          NEW
+                        </span>
+                      </button>
+                      <div class="e-commerce-home-page-frame6081">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="NewMercedesBenzGtrLicensedRideonCarKidsElectricToyI911"
+                          class="e-commerce-home-page-new-mercedes-benz-gtr-licensed-rideon-car-kids-electric-toy"
+                        />
+                      </div>
+                    </div>
+                    <div class="e-commerce-home-page-frame5745">
+                      <span
+                        class="e-commerce-home-page-text207 Title16PXMedium"
+                      >
+                        Kids Electric Car
+                      </span>
+                      <div class="e-commerce-home-page-frame5735">
+                        <div class="e-commerce-home-page-frame56724">
+                          <span
+                            class="e-commerce-home-page-text208 Title16PXMedium"
+                          >
+                            $960
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56624">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="FivestarI911"
+                            class="e-commerce-home-page-fivestar6"
+                          />
+                          <span
+                            class="e-commerce-home-page-text209 Title14PXSemibold"
+                          >
+                            (65)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-colour-chnage1">
+                        <div class="e-commerce-home-page-group10000059351">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse9I911"
+                            class="e-commerce-home-page-ellipse91"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse10I911"
+                            class="e-commerce-home-page-ellipse101"
+                          />
+                        </div>
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Ellipse8I911"
+                          class="e-commerce-home-page-ellipse81"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-cart27">
+                    <div class="e-commerce-home-page-cart28">
+                      <div class="e-commerce-home-page-frame56819">
+                        <div class="e-commerce-home-page-fill-heart25">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse12I912"
+                            class="e-commerce-home-page-ellipse1225"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="heartsmallI912"
+                            class="e-commerce-home-page-heartsmall23"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye25">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse13I912"
+                            class="e-commerce-home-page-ellipse1325"
+                          />
+                          <div class="e-commerce-home-page-quick-view25">
+                            <div class="e-commerce-home-page-group25">
+                              <img
+                                src="public/external/vectori912-au1j.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector36"
+                              />
+                              <img
+                                src="public/external/vectori912-fe2.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector37"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-frame6082">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="CopaSense1I912"
+                          class="e-commerce-home-page-copa-sense1"
+                        />
+                      </div>
+                    </div>
+                    <div class="e-commerce-home-page-frame5746">
+                      <span
+                        class="e-commerce-home-page-text210 Title16PXMedium"
+                      >
+                        Jr. Zoom Soccer Cleats
+                      </span>
+                      <div class="e-commerce-home-page-frame5736">
+                        <div class="e-commerce-home-page-frame56725">
+                          <span
+                            class="e-commerce-home-page-text211 Title16PXMedium"
+                          >
+                            $1160
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56625">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="FivestarI912"
+                            class="e-commerce-home-page-fivestar7"
+                          />
+                          <span
+                            class="e-commerce-home-page-text212 Title14PXSemibold"
+                          >
+                            (35)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-colour-chnage2">
+                        <div class="e-commerce-home-page-group10000059352">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse9I912"
+                            class="e-commerce-home-page-ellipse92"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse10I912"
+                            class="e-commerce-home-page-ellipse102"
+                          />
+                        </div>
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Ellipse8I912"
+                          class="e-commerce-home-page-ellipse82"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-cart29">
+                    <div class="e-commerce-home-page-cart30">
+                      <div class="e-commerce-home-page-frame56820">
+                        <div class="e-commerce-home-page-fill-heart26">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse12I912"
+                            class="e-commerce-home-page-ellipse1226"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="heartsmallI912"
+                            class="e-commerce-home-page-heartsmall24"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye26">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse13I912"
+                            class="e-commerce-home-page-ellipse1326"
+                          />
+                          <div class="e-commerce-home-page-quick-view26">
+                            <div class="e-commerce-home-page-group26">
+                              <img
+                                src="public/external/vectori912-5riu.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector38"
+                              />
+                              <img
+                                src="public/external/vectori912-njpw.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector39"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <button class="e-commerce-home-page-new-button2">
+                        <span
+                          class="e-commerce-home-page-text213 Title12PXRegular"
+                        >
+                          NEW
+                        </span>
+                      </button>
+                      <div class="e-commerce-home-page-frame6083">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="GP11PRD31I912"
+                          class="e-commerce-home-page-gp11prd31"
+                        />
+                      </div>
+                    </div>
+                    <div class="e-commerce-home-page-frame5747">
+                      <span
+                        class="e-commerce-home-page-text214 Title16PXMedium"
+                      >
+                        GP11 Shooter USB Gamepad
+                      </span>
+                      <div class="e-commerce-home-page-frame5737">
+                        <div class="e-commerce-home-page-frame56726">
+                          <span
+                            class="e-commerce-home-page-text215 Title16PXMedium"
+                          >
+                            $660
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56626">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="FourHalfStarI912"
+                            class="e-commerce-home-page-four-half-star5"
+                          />
+                          <span
+                            class="e-commerce-home-page-text216 Title14PXSemibold"
+                          >
+                            (55)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-colour-chnage3">
+                        <div class="e-commerce-home-page-group10000059353">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse9I912"
+                            class="e-commerce-home-page-ellipse93"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse10I912"
+                            class="e-commerce-home-page-ellipse103"
+                          />
+                        </div>
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Ellipse8I912"
+                          class="e-commerce-home-page-ellipse83"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-cart31">
+                    <div class="e-commerce-home-page-cart32">
+                      <div class="e-commerce-home-page-frame56821">
+                        <div class="e-commerce-home-page-fill-heart27">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse12I912"
+                            class="e-commerce-home-page-ellipse1227"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="heartsmallI912"
+                            class="e-commerce-home-page-heartsmall25"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-fill-eye27">
+                          <img
+                            src="public/external/ellipse13i912-c1zn-200h.png"
+                            alt="Ellipse13I912"
+                            class="e-commerce-home-page-ellipse1327"
+                          />
+                          <div class="e-commerce-home-page-quick-view27">
+                            <div class="e-commerce-home-page-group27">
+                              <img
+                                src="public/external/vectori912-roj.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector40"
+                              />
+                              <img
+                                src="public/external/vectori912-lo1.svg"
+                                alt="VectorI912"
+                                class="e-commerce-home-page-vector41"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-frame6084">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="IMAGE698717Z8A1X34750011000000LightReversiblequiltI912"
+                          class="e-commerce-home-page-image698717z8a1x34750011000000-light-reversiblequilt"
+                        />
+                      </div>
+                    </div>
+                    <div class="e-commerce-home-page-frame5748">
+                      <span
+                        class="e-commerce-home-page-text217 Title16PXMedium"
+                      >
+                        Quilted Satin Jacket
+                      </span>
+                      <div class="e-commerce-home-page-frame5738">
+                        <div class="e-commerce-home-page-frame56727">
+                          <span
+                            class="e-commerce-home-page-text218 Title16PXMedium"
+                          >
+                            $660
+                          </span>
+                        </div>
+                        <div class="e-commerce-home-page-frame56627">
+                          <img
+                            src="public/external/fourhalfstari912-uz2b.svg"
+                            alt="FourHalfStarI912"
+                            class="e-commerce-home-page-four-half-star6"
+                          />
+                          <span
+                            class="e-commerce-home-page-text219 Title14PXSemibold"
+                          >
+                            (55)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="e-commerce-home-page-colour-chnage4">
+                        <div class="e-commerce-home-page-group10000059354">
+                          <img
+                            src="public/external/ellipse9i912-tz7-200h.png"
+                            alt="Ellipse9I912"
+                            class="e-commerce-home-page-ellipse94"
+                          />
+                          <img
+                            src="public/external/ellipse10i912-v1p-200h.png"
+                            alt="Ellipse10I912"
+                            class="e-commerce-home-page-ellipse104"
+                          />
+                        </div>
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Ellipse8I912"
+                          class="e-commerce-home-page-ellipse84"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="e-commerce-home-page-frame627">
+              <span class="e-commerce-home-page-text220 Title16PXMedium">
+                View All Products
+              </span>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-frame740">
+            <div class="e-commerce-home-page-frame6222">
+              <div class="e-commerce-home-page-frame6192">
+                <div class="e-commerce-home-page-rectangle185">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Rectangle17I952"
+                    class="e-commerce-home-page-rectangle175"
+                  />
+                </div>
+                <span class="e-commerce-home-page-text221 Title16PXSemibold">
+                  Featured
+                </span>
+              </div>
+              <span class="e-commerce-home-page-text222 Heading36PXSemiBold">
+                New Arrival
+              </span>
+            </div>
+            <div class="e-commerce-home-page-frame739">
+              <div class="e-commerce-home-page-frame684">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="ps5slimgoedkopeplaystationlarge11011"
+                  class="e-commerce-home-page-ps5slimgoedkopeplaystationlarge1"
+                />
+                <div class="e-commerce-home-page-frame693">
+                  <div class="e-commerce-home-page-frame6891">
+                    <span
+                      class="e-commerce-home-page-text223 Heading24PXSemiBold"
+                    >
+                      PlayStation 5
+                    </span>
+                    <span class="e-commerce-home-page-text224 Title14PXRegular">
+                      Black and White version of the PS5 coming out on sale.
+                    </span>
+                  </div>
+                  <div class="e-commerce-home-page-frame6881">
+                    <span class="e-commerce-home-page-text225 Title16PXMedium">
+                      Shop Now
+                    </span>
+                    <div class="e-commerce-home-page-under-line1">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Line1I106"
+                        class="e-commerce-home-page-line11"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame738">
+                <div class="e-commerce-home-page-frame685">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="attractivewomanwearinghatposingblackbackground11151"
+                    class="e-commerce-home-page-attractivewomanwearinghatposingblackbackground1"
+                  />
+                  <div class="e-commerce-home-page-frame692">
+                    <div class="e-commerce-home-page-frame6892">
+                      <span
+                        class="e-commerce-home-page-text226 Heading24PXSemiBold"
+                      >
+                        Women’s Collections
+                      </span>
+                      <span
+                        class="e-commerce-home-page-text227 Title14PXRegular"
+                      >
+                        Featured woman collections that give you another vibe.
+                      </span>
+                    </div>
+                    <div class="e-commerce-home-page-frame6882">
+                      <span
+                        class="e-commerce-home-page-text228 Title16PXMedium"
+                      >
+                        Shop Now
+                      </span>
+                      <div class="e-commerce-home-page-under-line2">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Line1I115"
+                          class="e-commerce-home-page-line12"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame737">
+                  <div class="e-commerce-home-page-frame686">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse241151"
+                      class="e-commerce-home-page-ellipse241"
+                    />
+                    <div class="e-commerce-home-page-frame707">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="IMAGE69694768amazonechopngcliparttransparentamazon1151"
+                        class="e-commerce-home-page-image69694768amazonechopngcliparttransparentamazon"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-frame6911">
+                      <div class="e-commerce-home-page-frame6901">
+                        <span
+                          class="e-commerce-home-page-text229 Heading24PXSemiBold"
+                        >
+                          Speakers
+                        </span>
+                        <span
+                          class="e-commerce-home-page-text230 Title14PXRegular"
+                        >
+                          Amazon wireless speakers
+                        </span>
+                      </div>
+                      <div class="e-commerce-home-page-frame6883">
+                        <span
+                          class="e-commerce-home-page-text231 Title16PXMedium"
+                        >
+                          Shop Now
+                        </span>
+                        <div class="e-commerce-home-page-under-line3">
+                          <img
+                            src="public/external/line1i115-7hsj.svg"
+                            alt="Line1I115"
+                            class="e-commerce-home-page-line13"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-frame687">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse241121"
+                      class="e-commerce-home-page-ellipse242"
+                    />
+                    <div class="e-commerce-home-page-frame706">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="IMAGE652e82cd70aa6522dd785109a455904c1121"
+                        class="e-commerce-home-page-image652e82cd70aa6522dd785109a455904c"
+                      />
+                    </div>
+                    <div class="e-commerce-home-page-frame6912">
+                      <div class="e-commerce-home-page-frame6902">
+                        <span
+                          class="e-commerce-home-page-text232 Heading24PXSemiBold"
+                        >
+                          Perfume
+                        </span>
+                        <span
+                          class="e-commerce-home-page-text233 Title14PXRegular"
+                        >
+                          GUCCI INTENSE OUD EDP
+                        </span>
+                      </div>
+                      <div class="e-commerce-home-page-frame6884">
+                        <span
+                          class="e-commerce-home-page-text234 Title16PXMedium"
+                        >
+                          Shop Now
+                        </span>
+                        <div class="e-commerce-home-page-under-line4">
+                          <img
+                            src="public/external/line1i112-lxx9.svg"
+                            alt="Line1I112"
+                            class="e-commerce-home-page-line14"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-frame7021">
+            <div class="e-commerce-home-page-frame701">
+              <div class="e-commerce-home-page-services1">
+                <div class="e-commerce-home-page-group10000059381">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse6I120"
+                    class="e-commerce-home-page-ellipse62"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse5I120"
+                    class="e-commerce-home-page-ellipse52"
+                  />
+                </div>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="icondeliveryI120"
+                  class="e-commerce-home-page-icondelivery"
+                />
+              </div>
+              <div class="e-commerce-home-page-frame695">
+                <span class="e-commerce-home-page-text235 Title20PXSemibold">
+                  FREE AND FAST DELIVERY
+                </span>
+                <span class="e-commerce-home-page-text236 Title14PXRegular">
+                  Free delivery for all orders over $140
+                </span>
+              </div>
+            </div>
+            <div class="e-commerce-home-page-frame7022">
+              <div class="e-commerce-home-page-services2">
+                <div class="e-commerce-home-page-group10000059382">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse6I120"
+                    class="e-commerce-home-page-ellipse63"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse5I120"
+                    class="e-commerce-home-page-ellipse53"
+                  />
+                </div>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="IconCustomerserviceI120"
+                  class="e-commerce-home-page-icon-customerservice"
+                />
+              </div>
+              <div class="e-commerce-home-page-frame696">
+                <span class="e-commerce-home-page-text237 Title20PXSemibold">
+                  24/7 CUSTOMER SERVICE
+                </span>
+                <span class="e-commerce-home-page-text238 Title14PXRegular">
+                  Friendly 24/7 customer support
+                </span>
+              </div>
+            </div>
+            <div class="e-commerce-home-page-frame704">
+              <div class="e-commerce-home-page-services3">
+                <div class="e-commerce-home-page-group10000059383">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse6I120"
+                    class="e-commerce-home-page-ellipse64"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse5I120"
+                    class="e-commerce-home-page-ellipse54"
+                  />
+                </div>
+                <div class="e-commerce-home-page-iconsecure">
+                  <div class="e-commerce-home-page-vuesaxoutlineshieldtick">
+                    <div class="e-commerce-home-page-shieldtick">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI120"
+                        class="e-commerce-home-page-vector42"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI120"
+                        class="e-commerce-home-page-vector43"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame697">
+                <span class="e-commerce-home-page-text239 Title20PXSemibold">
+                  MONEY BACK GUARANTEE
+                </span>
+                <span class="e-commerce-home-page-text240 Title14PXRegular">
+                  We reurn money within 30 days
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-footer">
+            <div class="e-commerce-home-page-frame643">
+              <div class="e-commerce-home-page-under-line5">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Line1I142"
+                  class="e-commerce-home-page-line15"
+                />
+              </div>
+              <div class="e-commerce-home-page-frame67">
+                <div class="e-commerce-home-page-frame66">
+                  <div class="e-commerce-home-page-iconcopyright">
+                    <div class="e-commerce-home-page-group28">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI142"
+                        class="e-commerce-home-page-vector44"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI142"
+                        class="e-commerce-home-page-vector45"
+                      />
+                    </div>
+                  </div>
+                  <span class="e-commerce-home-page-text241 Title16PXRegular">
+                    Copyright Rimel 2022. All right reserved
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="e-commerce-home-page-frame743">
+              <div class="e-commerce-home-page-frame717">
+                <div class="e-commerce-home-page-frame716">
+                  <div class="e-commerce-home-page-frame715">
+                    <div class="e-commerce-home-page-logo1">
+                      <span
+                        class="e-commerce-home-page-text242 Heading24PXBold"
+                      >
+                        Exclusive
+                      </span>
+                    </div>
+                    <span class="e-commerce-home-page-text243 Title20PXMedium">
+                      Subscribe
+                    </span>
+                  </div>
+                  <span class="e-commerce-home-page-text244 Title16PXRegular">
+                    Get 10% off your first order
+                  </span>
+                </div>
+                <div class="e-commerce-home-page-send-mail">
+                  <span class="e-commerce-home-page-text245 Title16PXRegular">
+                    Enter your email
+                  </span>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsendI142"
+                    class="e-commerce-home-page-iconsend"
+                  />
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame713">
+                <span class="e-commerce-home-page-text246 Title20PXMedium">
+                  Support
+                </span>
+                <div class="e-commerce-home-page-frame712">
+                  <span class="e-commerce-home-page-text247 Title16PXRegular">
+                    111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.
+                  </span>
+                  <span class="e-commerce-home-page-text248 Title16PXRegular">
+                    exclusive@gmail.com
+                  </span>
+                  <span class="e-commerce-home-page-text249 Title16PXRegular">
+                    +88015-88888-9999
+                  </span>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame711">
+                <span class="e-commerce-home-page-text250 Title20PXMedium">
+                  Account
+                </span>
+                <div class="e-commerce-home-page-frame710">
+                  <span class="e-commerce-home-page-text251 Title16PXRegular">
+                    My Account
+                  </span>
+                  <span class="e-commerce-home-page-text252 Title16PXRegular">
+                    Login / Register
+                  </span>
+                  <span class="e-commerce-home-page-text253 Title16PXRegular">
+                    Cart
+                  </span>
+                  <span class="e-commerce-home-page-text254 Title16PXRegular">
+                    Wishlist
+                  </span>
+                  <span class="e-commerce-home-page-text255 Title16PXRegular">
+                    Shop
+                  </span>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame709">
+                <span class="e-commerce-home-page-text256 Title20PXMedium">
+                  Quick Link
+                </span>
+                <div class="e-commerce-home-page-frame708">
+                  <span class="e-commerce-home-page-text257 Title16PXRegular">
+                    Privacy Policy
+                  </span>
+                  <span class="e-commerce-home-page-text258 Title16PXRegular">
+                    Terms Of Use
+                  </span>
+                  <span class="e-commerce-home-page-text259 Title16PXRegular">
+                    FAQ
+                  </span>
+                  <span class="e-commerce-home-page-text260 Title16PXRegular">
+                    Contact
+                  </span>
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame742">
+                <div class="e-commerce-home-page-frame721">
+                  <span class="e-commerce-home-page-text261 Title20PXMedium">
+                    Download App
+                  </span>
+                  <div class="e-commerce-home-page-frame720">
+                    <span class="e-commerce-home-page-text262 Title12PXMedium">
+                      Save $3 with App New User Only
+                    </span>
+                    <div class="e-commerce-home-page-frame719">
+                      <div class="e-commerce-home-page-qr-code">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Qrcode1I142"
+                          class="e-commerce-home-page-qrcode1"
+                        />
+                      </div>
+                      <div class="e-commerce-home-page-frame718">
+                        <div class="e-commerce-home-page-google-play">
+                          <img
+                            src="public/external/pngtransparentgoogleplaystorelogogoogleplayappstori142-u3a-200h.png"
+                            alt="pngtransparentgoogleplaystorelogogoogleplayappstorI142"
+                            class="e-commerce-home-page-pngtransparentgoogleplaystorelogogoogleplayappstor"
+                          />
+                          <img
+                            src="public/external/vector1i142-kkra.svg"
+                            alt="Vector1I142"
+                            class="e-commerce-home-page-vector1"
+                          />
+                          <img
+                            src="public/external/vector2i142-83f.svg"
+                            alt="Vector2I142"
+                            class="e-commerce-home-page-vector2"
+                          />
+                          <img
+                            src="public/external/vector3i142-adv.svg"
+                            alt="Vector3I142"
+                            class="e-commerce-home-page-vector3"
+                          />
+                          <img
+                            src="public/external/vector4i142-loncj.svg"
+                            alt="Vector4I142"
+                            class="e-commerce-home-page-vector4"
+                          />
+                        </div>
+                        <div class="e-commerce-home-page-app-store">
+                          <img
+                            src="public/external/downloadappstorei142-6ygl-200h.png"
+                            alt="downloadappstoreI142"
+                            class="e-commerce-home-page-downloadappstore"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-frame741">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="IconFacebookI142"
+                    class="e-commerce-home-page-icon-facebook"
+                  />
+                  <div class="e-commerce-home-page-icon-twitter">
+                    <div class="e-commerce-home-page-group29">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI142"
+                        class="e-commerce-home-page-vector46"
+                      />
+                    </div>
+                  </div>
+                  <div class="e-commerce-home-page-iconinstagram">
+                    <div class="e-commerce-home-page-group30">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI142"
+                        class="e-commerce-home-page-vector47"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI142"
+                        class="e-commerce-home-page-vector48"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI142"
+                        class="e-commerce-home-page-vector49"
+                      />
+                    </div>
+                  </div>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="IconLinkedinI142"
+                    class="e-commerce-home-page-icon-linkedin"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-top-header">
+            <div class="e-commerce-home-page-frame746">
+              <div class="e-commerce-home-page-frame555">
+                <span class="e-commerce-home-page-text263 Title14PXRegular">
+                  Summer Sale For All Swim Suits And Free Express Delivery - OFF
+                  50%!
+                </span>
+                <span class="e-commerce-home-page-text264">ShopNow</span>
+              </div>
+              <div class="e-commerce-home-page-frame549">
+                <span class="e-commerce-home-page-text265 Title14PXRegular">
+                  English
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="DropDownI145"
+                  class="e-commerce-home-page-drop-down3"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-header1">
+            <div class="e-commerce-home-page-frame556">
+              <div class="e-commerce-home-page-logo2">
+                <span class="e-commerce-home-page-text266 Heading24PXBold">
+                  Exclusive
+                </span>
+              </div>
+              <div class="e-commerce-home-page-frame554">
+                <div class="e-commerce-home-page-header2">
+                  <span class="e-commerce-home-page-text267 Title16PXRegular">
+                    Home
+                  </span>
+                  <div class="e-commerce-home-page-under-line6">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Line1I149"
+                      class="e-commerce-home-page-line16"
+                    />
+                  </div>
+                </div>
+                <div class="e-commerce-home-page-header3">
+                  <span class="e-commerce-home-page-text268 Title16PXRegular">
+                    Contact
+                  </span>
+                </div>
+                <div class="e-commerce-home-page-header4">
+                  <span class="e-commerce-home-page-text269 Title16PXRegular">
+                    About
+                  </span>
+                </div>
+                <div class="e-commerce-home-page-header5">
+                  <span class="e-commerce-home-page-text270 Title16PXRegular">
+                    Sign Up
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="e-commerce-home-page-frame552">
+              <div class="e-commerce-home-page-search-component-set">
+                <div class="e-commerce-home-page-frame550">
+                  <span class="e-commerce-home-page-text271 Title12PXRegular">
+                    What are you looking for?
+                  </span>
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Component2I149"
+                    class="e-commerce-home-page-component2"
+                  />
+                </div>
+              </div>
+              <div class="e-commerce-home-page-frame551">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="WishlistI149"
+                  class="e-commerce-home-page-wishlist"
+                />
+                <div class="e-commerce-home-page-cart1withbuy">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Cart1I149"
+                    class="e-commerce-home-page-cart1"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="e-commerce-home-page-line31">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line3I153"
+              class="e-commerce-home-page-line32"
+            />
+          </div>
+          <div class="e-commerce-home-page-fillwith-up-arrow">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Ellipse16I165"
+              class="e-commerce-home-page-ellipse164"
+            />
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="iconsarrowupI165"
+              class="e-commerce-home-page-iconsarrowup"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

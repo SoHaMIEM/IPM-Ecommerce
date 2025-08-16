@@ -1,0 +1,2731 @@
+<!DOCTYPE html>
+<html lang="english">
+  <head>
+    <title>exported project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./category-dropdown.css" rel="stylesheet" />
+
+      <div class="category-dropdown-container">
+        <div class="category-dropdown-category-dropdown">
+          <img
+            src="https://play.teleporthq.io/static/svg/default-img.svg"
+            alt="Line51632"
+            class="category-dropdown-line51"
+          />
+          <img
+            src="https://play.teleporthq.io/static/svg/default-img.svg"
+            alt="Line71632"
+            class="category-dropdown-line7"
+          />
+          <img
+            src="https://play.teleporthq.io/static/svg/default-img.svg"
+            alt="Line41632"
+            class="category-dropdown-line4"
+          />
+          <div class="category-dropdown-frame768">
+            <div class="category-dropdown-frame558">
+              <span class="category-dropdown-text100 Title16PXRegular">
+                Woman’s Fashion
+              </span>
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="DropDown1632"
+                class="category-dropdown-drop-down1"
+              />
+            </div>
+            <div class="category-dropdown-frame559">
+              <span class="category-dropdown-text101 Title16PXRegular">
+                Men’s Fashion
+              </span>
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="DropDown1632"
+                class="category-dropdown-drop-down2"
+              />
+            </div>
+            <span class="category-dropdown-text102 Title16PXRegular">
+              Electronics
+            </span>
+            <span class="category-dropdown-text103 Title16PXRegular">
+              Home &amp; Lifestyle
+            </span>
+            <span class="category-dropdown-text104 Title16PXRegular">
+              Medicine
+            </span>
+            <span class="category-dropdown-text105 Title16PXRegular">
+              Sports &amp; Outdoor
+            </span>
+            <span class="category-dropdown-text106 Title16PXRegular">
+              Baby’s &amp; Toys
+            </span>
+            <span class="category-dropdown-text107 Title16PXRegular">
+              Groceries &amp; Pets
+            </span>
+            <span class="category-dropdown-text108 Title16PXRegular">
+              Health &amp; Beauty
+            </span>
+          </div>
+          <div class="category-dropdown-frame560">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="heroendframecvklg0xk3w6elarge21632"
+              class="category-dropdown-heroendframecvklg0xk3w6elarge2"
+            />
+            <div class="category-dropdown-frame563">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="IMAGE1200pxApplegraylogo11632"
+                class="category-dropdown-image1200px-applegraylogo1"
+              />
+              <span class="category-dropdown-text109 Title16PXRegular">
+                iPhone 14 Series
+              </span>
+            </div>
+            <span class="category-dropdown-text110 Heading48PXSemiBold">
+              Up to 10% off Voucher
+            </span>
+            <div class="category-dropdown-frame562">
+              <div class="category-dropdown-frame561">
+                <span class="category-dropdown-text111 Title16PXMedium">
+                  Shop Now
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Line51632"
+                  class="category-dropdown-line52"
+                />
+              </div>
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="iconsarrowright1632"
+                class="category-dropdown-iconsarrowright1"
+              />
+            </div>
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Ellipse41632"
+              class="category-dropdown-ellipse4"
+            />
+            <div class="category-dropdown-frame564">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse71632"
+                class="category-dropdown-ellipse7"
+              />
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse21632"
+                class="category-dropdown-ellipse2"
+              />
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse51632"
+                class="category-dropdown-ellipse51"
+              />
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse31632"
+                class="category-dropdown-ellipse3"
+              />
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="Ellipse61632"
+                class="category-dropdown-ellipse61"
+              />
+            </div>
+          </div>
+          <div class="category-dropdown-frame6011">
+            <span class="category-dropdown-text112 Title16PXMedium">
+              View All Products
+            </span>
+          </div>
+          <div class="category-dropdown-frame600">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Ellipse231632"
+              class="category-dropdown-ellipse23"
+            />
+            <span class="category-dropdown-text113 Heading48PXSemiBold">
+              Enhance Your Music Experience
+            </span>
+            <div class="category-dropdown-frame6012">
+              <div class="category-dropdown-flash-sell-timer1">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse20I163"
+                  class="category-dropdown-ellipse20"
+                />
+                <div class="category-dropdown-frame5831">
+                  <span class="category-dropdown-text114 Title16PXSemibold">
+                    23
+                  </span>
+                  <span class="category-dropdown-text115">Hours</span>
+                </div>
+              </div>
+              <div class="category-dropdown-flash-sell-timer2">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse19I163"
+                  class="category-dropdown-ellipse19"
+                />
+                <div class="category-dropdown-frame5801">
+                  <span class="category-dropdown-text116 Title16PXSemibold">
+                    05
+                  </span>
+                  <span class="category-dropdown-text117">Days</span>
+                </div>
+              </div>
+              <div class="category-dropdown-flash-sell-timer3">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse21I163"
+                  class="category-dropdown-ellipse21"
+                />
+                <div class="category-dropdown-frame584">
+                  <span class="category-dropdown-text118 Title16PXSemibold">
+                    59
+                  </span>
+                  <span class="category-dropdown-text119">Minutes</span>
+                </div>
+              </div>
+              <div class="category-dropdown-flash-sell-timer4">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Ellipse22I163"
+                  class="category-dropdown-ellipse22"
+                />
+                <div class="category-dropdown-frame585">
+                  <span class="category-dropdown-text120 Title16PXSemibold">
+                    35
+                  </span>
+                  <span class="category-dropdown-text121">Seconds</span>
+                </div>
+              </div>
+            </div>
+            <button class="category-dropdown-button1">
+              <span class="category-dropdown-text122 Title16PXMedium">
+                Buy Now!
+              </span>
+            </button>
+            <span class="category-dropdown-text123 Title16PXSemibold">
+              Categories
+            </span>
+            <div class="category-dropdown-frame694">
+              <img
+                src="https://play.teleporthq.io/static/svg/default-img.svg"
+                alt="JBLBOOMBOX2HERO020x1111632"
+                class="category-dropdown-jblboombox2hero020x111"
+              />
+            </div>
+          </div>
+          <div class="category-dropdown-frame728">
+            <div class="category-dropdown-frame727">
+              <div class="category-dropdown-frame725">
+                <div class="category-dropdown-frame626">
+                  <div class="category-dropdown-frame625">
+                    <div class="category-dropdown-rectangle181">
+                      <img
+                        src="public/external/rectangle17i163-219v-200w.png"
+                        alt="Rectangle17I163"
+                        class="category-dropdown-rectangle171"
+                      />
+                    </div>
+                    <span class="category-dropdown-text124 Title16PXSemibold">
+                      Today’s
+                    </span>
+                  </div>
+                  <span class="category-dropdown-text125 Heading36PXSemiBold">
+                    Flash Sales
+                  </span>
+                </div>
+                <div class="category-dropdown-group1000005936">
+                  <div class="category-dropdown-frame5802">
+                    <span class="category-dropdown-text126 Title12PXMedium">
+                      Days
+                    </span>
+                    <span class="category-dropdown-text127 Heading32PXBold">
+                      03
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame581">
+                    <span class="category-dropdown-text128 Title12PXMedium">
+                      Hours
+                    </span>
+                    <span class="category-dropdown-text129 Heading32PXBold">
+                      23
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame582">
+                    <span class="category-dropdown-text130 Title12PXMedium">
+                      Minutes
+                    </span>
+                    <span class="category-dropdown-text131 Heading32PXBold">
+                      19
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame5832">
+                    <span class="category-dropdown-text132 Title12PXMedium">
+                      Seconds
+                    </span>
+                    <span class="category-dropdown-text133 Heading32PXBold">
+                      56
+                    </span>
+                  </div>
+                  <div class="category-dropdown-semiclone1">
+                    <img
+                      src="public/external/ellipse171632-43u-200h.png"
+                      alt="Ellipse171632"
+                      class="category-dropdown-ellipse171"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse181632"
+                      class="category-dropdown-ellipse181"
+                    />
+                  </div>
+                  <div class="category-dropdown-semiclone2">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse171632"
+                      class="category-dropdown-ellipse172"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse181632"
+                      class="category-dropdown-ellipse182"
+                    />
+                  </div>
+                  <div class="category-dropdown-semiclone3">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse171632"
+                      class="category-dropdown-ellipse173"
+                    />
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Ellipse181632"
+                      class="category-dropdown-ellipse183"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-frame726">
+                <div class="category-dropdown-fill-with-left-arrow1">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse15I163"
+                    class="category-dropdown-ellipse151"
+                  />
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="iconsarrowleftI163"
+                    class="category-dropdown-iconsarrowleft1"
+                  />
+                </div>
+                <div class="category-dropdown-fillwith-right-arrow1">
+                  <img
+                    src="https://play.teleporthq.io/static/svg/default-img.svg"
+                    alt="Ellipse16I163"
+                    class="category-dropdown-ellipse161"
+                  />
+                  <img
+                    src="public/external/iconsarrowrighti163-kg1b.svg"
+                    alt="iconsarrowrightI163"
+                    class="category-dropdown-iconsarrowright2"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="category-dropdown-frame577">
+              <div class="category-dropdown-cart-with-flat-discount1">
+                <div class="category-dropdown-frame5701">
+                  <div class="category-dropdown-discountpercent1">
+                    <span class="category-dropdown-text134 Title12PXRegular">
+                      -40%
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame5751">
+                    <div class="category-dropdown-fill-heart10">
+                      <img
+                        src="public/external/ellipse12i163-j4xa-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1210"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-n3o.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall10"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye10">
+                      <img
+                        src="public/external/ellipse13i163-u3mr-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1310"
+                      />
+                      <div class="category-dropdown-quick-view10">
+                        <div class="category-dropdown-group10">
+                          <img
+                            src="public/external/vectori163-wl5d.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector10"
+                          />
+                          <img
+                            src="public/external/vectori163-hpy.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector11"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame611">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="g922500x5001I163"
+                      class="category-dropdown-g922500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5691">
+                  <span class="category-dropdown-text135 Title16PXMedium">
+                    HAVIT HV-G92 Gamepad
+                  </span>
+                  <div class="category-dropdown-frame56710">
+                    <span class="category-dropdown-text136 Title16PXMedium">
+                      $120
+                    </span>
+                    <span class="category-dropdown-text137">$160</span>
+                  </div>
+                  <div class="category-dropdown-frame56610">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FivestarI163"
+                      class="category-dropdown-fivestar1"
+                    />
+                    <span class="category-dropdown-text138 Title14PXSemibold">
+                      (88)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-cart-with-flat-discount2">
+                <div class="category-dropdown-frame5702">
+                  <div class="category-dropdown-discountpercent2">
+                    <span class="category-dropdown-text139 Title12PXRegular">
+                      -35%
+                    </span>
+                  </div>
+                  <img
+                    src="public/external/rectangle15i163-qrae-200h.png"
+                    alt="Rectangle15I163"
+                    class="category-dropdown-rectangle151"
+                  />
+                  <span class="category-dropdown-text140 Title16PXMedium">
+                    Add To Cart
+                  </span>
+                  <div class="category-dropdown-frame5752">
+                    <div class="category-dropdown-fill-heart11">
+                      <img
+                        src="public/external/ellipse12i163-gv68-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1211"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-bv2t.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall11"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye11">
+                      <img
+                        src="public/external/ellipse13i163-q47g-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1311"
+                      />
+                      <div class="category-dropdown-quick-view11">
+                        <div class="category-dropdown-group11">
+                          <img
+                            src="public/external/vectori163-z1fa.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector12"
+                          />
+                          <img
+                            src="public/external/vectori163-tqkd.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector13"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame6121">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="ak90001500x5001I163"
+                      class="category-dropdown-ak90001500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5692">
+                  <span class="category-dropdown-text141 Title16PXMedium">
+                    AK-900 Wired Keyboard
+                  </span>
+                  <div class="category-dropdown-frame56711">
+                    <span class="category-dropdown-text142 Title16PXMedium">
+                      $960
+                    </span>
+                    <span class="category-dropdown-text143">$1160</span>
+                  </div>
+                  <div class="category-dropdown-frame56611">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourStarI163"
+                      class="category-dropdown-four-star1"
+                    />
+                    <span class="category-dropdown-text144 Title14PXSemibold">
+                      (75)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-cart-with-flat-discount3">
+                <div class="category-dropdown-frame5703">
+                  <div class="category-dropdown-discountpercent3">
+                    <span class="category-dropdown-text145 Title12PXRegular">
+                      -30%
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame5753">
+                    <div class="category-dropdown-fill-heart12">
+                      <img
+                        src="public/external/ellipse12i163-bilm-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1212"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-i9hc.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall12"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye12">
+                      <img
+                        src="public/external/ellipse13i163-bbur-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1312"
+                      />
+                      <div class="category-dropdown-quick-view12">
+                        <div class="category-dropdown-group12">
+                          <img
+                            src="public/external/vectori163-7qze.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector14"
+                          />
+                          <img
+                            src="public/external/vectori163-9qgk.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector15"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame613">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="g27cq4500x5001I163"
+                      class="category-dropdown-g27cq4500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5693">
+                  <span class="category-dropdown-text146 Title16PXMedium">
+                    IPS LCD Gaming Monitor
+                  </span>
+                  <div class="category-dropdown-frame56712">
+                    <span class="category-dropdown-text147 Title16PXMedium">
+                      $370
+                    </span>
+                    <span class="category-dropdown-text148">$400</span>
+                  </div>
+                  <div class="category-dropdown-frame56612">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FivestarI163"
+                      class="category-dropdown-fivestar2"
+                    />
+                    <span class="category-dropdown-text149 Title14PXSemibold">
+                      (99)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-cart-with-flat-discount4">
+                <div class="category-dropdown-frame5704">
+                  <div class="category-dropdown-discountpercent4">
+                    <span class="category-dropdown-text150 Title12PXRegular">
+                      -25%
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame5754">
+                    <div class="category-dropdown-fill-heart13">
+                      <img
+                        src="public/external/ellipse12i163-ykih-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1213"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-3ueg.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall13"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye13">
+                      <img
+                        src="public/external/ellipse13i163-x205j-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1313"
+                      />
+                      <div class="category-dropdown-quick-view13">
+                        <div class="category-dropdown-group13">
+                          <img
+                            src="public/external/vectori163-wov.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector16"
+                          />
+                          <img
+                            src="public/external/vectori163-ksgp.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector17"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame6141">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="sammoghadamkhamsehkvmdsTrGOBMunsplash1I163"
+                      class="category-dropdown-sammoghadamkhamsehkvmds-tr-gob-munsplash11"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5694">
+                  <span class="category-dropdown-text151 Title16PXMedium">
+                    S-Series Comfort Chair
+                  </span>
+                  <div class="category-dropdown-frame56713">
+                    <span class="category-dropdown-text152 Title16PXMedium">
+                      $375
+                    </span>
+                    <span class="category-dropdown-text153">$400</span>
+                  </div>
+                  <div class="category-dropdown-frame56613">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourHalfStarI163"
+                      class="category-dropdown-four-half-star1"
+                    />
+                    <span class="category-dropdown-text154 Title14PXSemibold">
+                      (99)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-cart-with-flat-discount5">
+                <div class="category-dropdown-frame5705">
+                  <div class="category-dropdown-discountpercent5">
+                    <span class="category-dropdown-text155 Title12PXRegular">
+                      -25%
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame5755">
+                    <div class="category-dropdown-fill-heart14">
+                      <img
+                        src="public/external/ellipse12i163-mund-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1214"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye14">
+                      <img
+                        src="public/external/ellipse13i163-xfr-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1314"
+                      />
+                      <div class="category-dropdown-quick-view14">
+                        <div class="category-dropdown-group14"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame6142">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="sammoghadamkhamsehkvmdsTrGOBMunsplash1I163"
+                      class="category-dropdown-sammoghadamkhamsehkvmds-tr-gob-munsplash12"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5695">
+                  <span class="category-dropdown-text156 Title16PXMedium">
+                    S-Series Comfort Chair
+                  </span>
+                  <div class="category-dropdown-frame56714">
+                    <span class="category-dropdown-text157 Title16PXMedium">
+                      $375
+                    </span>
+                    <span class="category-dropdown-text158">$400</span>
+                  </div>
+                  <div class="category-dropdown-frame56614">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FourHalfStarI163"
+                      class="category-dropdown-four-half-star2"
+                    />
+                    <span class="category-dropdown-text159 Title14PXSemibold">
+                      (99)
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-frame730">
+            <div class="category-dropdown-frame729">
+              <div class="category-dropdown-frame624">
+                <div class="category-dropdown-frame623">
+                  <div class="category-dropdown-rectangle182">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Rectangle17I163"
+                      class="category-dropdown-rectangle172"
+                    />
+                  </div>
+                  <span class="category-dropdown-text160 Title16PXSemibold">
+                    Categories
+                  </span>
+                </div>
+                <span class="category-dropdown-text161 Heading36PXSemiBold">
+                  Browse By Category
+                </span>
+              </div>
+              <div class="category-dropdown-frame615">
+                <div class="category-dropdown-fill-with-left-arrow2">
+                  <img
+                    src="public/external/ellipse15i163-v32-200h.png"
+                    alt="Ellipse15I163"
+                    class="category-dropdown-ellipse152"
+                  />
+                  <img
+                    src="public/external/iconsarrowlefti163-qgj.svg"
+                    alt="iconsarrowleftI163"
+                    class="category-dropdown-iconsarrowleft2"
+                  />
+                </div>
+                <div class="category-dropdown-fillwith-right-arrow2">
+                  <img
+                    src="public/external/ellipse16i163-hs9-200h.png"
+                    alt="Ellipse16I163"
+                    class="category-dropdown-ellipse162"
+                  />
+                  <img
+                    src="public/external/iconsarrowrighti163-vlaqr.svg"
+                    alt="iconsarrowrightI163"
+                    class="category-dropdown-iconsarrowright3"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="category-dropdown-frame597">
+              <div class="category-dropdown-category-phone1">
+                <span class="category-dropdown-text162 Title16PXRegular">
+                  Phones
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryCellPhoneI163"
+                  class="category-dropdown-category-cell-phone"
+                />
+              </div>
+              <div class="category-dropdown-category-phone2">
+                <span class="category-dropdown-text163 Title16PXRegular">
+                  Computers
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryComputerI163"
+                  class="category-dropdown-category-computer"
+                />
+              </div>
+              <div class="category-dropdown-category-phone3">
+                <span class="category-dropdown-text164 Title16PXRegular">
+                  SmartWatch
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategorySmartWatchI163"
+                  class="category-dropdown-category-smart-watch"
+                />
+              </div>
+              <div class="category-dropdown-category-phone4">
+                <span class="category-dropdown-text165 Title16PXRegular">
+                  Camera
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryCameraI163"
+                  class="category-dropdown-category-camera"
+                />
+              </div>
+              <div class="category-dropdown-category-phone5">
+                <span class="category-dropdown-text166 Title16PXRegular">
+                  HeadPhones
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryHeadphoneI163"
+                  class="category-dropdown-category-headphone"
+                />
+              </div>
+              <div class="category-dropdown-category-phone6">
+                <span class="category-dropdown-text167 Title16PXRegular">
+                  Gaming
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="CategoryGamepadI163"
+                  class="category-dropdown-category-gamepad"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-frame732">
+            <div class="category-dropdown-frame731">
+              <div class="category-dropdown-frame621">
+                <div class="category-dropdown-frame620">
+                  <div class="category-dropdown-rectangle183">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="Rectangle17I163"
+                      class="category-dropdown-rectangle173"
+                    />
+                  </div>
+                  <span class="category-dropdown-text168 Title16PXSemibold">
+                    This Month
+                  </span>
+                </div>
+                <span class="category-dropdown-text169 Heading36PXSemiBold">
+                  Best Selling Products
+                </span>
+              </div>
+              <button class="category-dropdown-button2">
+                <span class="category-dropdown-text170 Title16PXMedium">
+                  View All
+                </span>
+              </button>
+            </div>
+            <div class="category-dropdown-frame603">
+              <div class="category-dropdown-cart10">
+                <div class="category-dropdown-cart11">
+                  <div class="category-dropdown-frame56810">
+                    <div class="category-dropdown-fill-heart15">
+                      <img
+                        src="public/external/ellipse12i163-41hb-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1215"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-fsku.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall14"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye15">
+                      <img
+                        src="public/external/ellipse13i163-5wps-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1315"
+                      />
+                      <div class="category-dropdown-quick-view15">
+                        <div class="category-dropdown-group15">
+                          <img
+                            src="public/external/vectori163-waqx.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector18"
+                          />
+                          <img
+                            src="public/external/vectori163-6ixf.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector19"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame605">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="IMAGE672462ZAH9D56260021000000LightTheNorthFacexGuI163"
+                      class="category-dropdown-image672462zah9d56260021000000-light-the-north-facex-gu"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5696">
+                  <span class="category-dropdown-text171 Title16PXMedium">
+                    The north coat
+                  </span>
+                  <div class="category-dropdown-frame56715">
+                    <span class="category-dropdown-text172 Title16PXMedium">
+                      $260
+                    </span>
+                    <span class="category-dropdown-text173">$360</span>
+                  </div>
+                  <div class="category-dropdown-frame56615">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="FivestarI163"
+                      class="category-dropdown-fivestar3"
+                    />
+                    <span class="category-dropdown-text174 Title14PXSemibold">
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-cart12">
+                <div class="category-dropdown-cart13">
+                  <div class="category-dropdown-frame56811">
+                    <div class="category-dropdown-fill-heart16">
+                      <img
+                        src="public/external/ellipse12i163-anu-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1216"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-1b8.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall15"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye16">
+                      <img
+                        src="public/external/ellipse13i163-59u-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1316"
+                      />
+                      <div class="category-dropdown-quick-view16">
+                        <div class="category-dropdown-group16">
+                          <img
+                            src="public/external/vectori163-5na.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector20"
+                          />
+                          <img
+                            src="public/external/vectori163-9u3d.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector21"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame606">
+                    <img
+                      src="https://play.teleporthq.io/static/svg/default-img.svg"
+                      alt="IMAGE5479539C2ST87460010820000LightGucciSavoymediuI163"
+                      class="category-dropdown-image5479539c2st87460010820000-light-gucci-savoymediu"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5697">
+                  <span class="category-dropdown-text175 Title16PXMedium">
+                    Gucci duffle bag
+                  </span>
+                  <div class="category-dropdown-frame56716">
+                    <span class="category-dropdown-text176 Title16PXMedium">
+                      $960
+                    </span>
+                    <span class="category-dropdown-text177">$1160</span>
+                  </div>
+                  <div class="category-dropdown-frame56616">
+                    <img
+                      src="public/external/fourhalfstari163-183.svg"
+                      alt="FourHalfStarI163"
+                      class="category-dropdown-four-half-star3"
+                    />
+                    <span class="category-dropdown-text178 Title14PXSemibold">
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-cart14">
+                <div class="category-dropdown-cart15">
+                  <div class="category-dropdown-frame56812">
+                    <div class="category-dropdown-fill-heart17">
+                      <img
+                        src="public/external/ellipse12i163-l41-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1217"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-7gg7.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall16"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye17">
+                      <img
+                        src="public/external/ellipse13i163-a3zc-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1317"
+                      />
+                      <div class="category-dropdown-quick-view17">
+                        <div class="category-dropdown-group17">
+                          <img
+                            src="public/external/vectori163-vyey.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector22"
+                          />
+                          <img
+                            src="public/external/vectori163-z84l.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector23"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame610">
+                    <img
+                      src="public/external/gammaxxl240argb1500x5001i163-kfn-200h.png"
+                      alt="gammaxxl240argb1500x5001I163"
+                      class="category-dropdown-gammaxxl240argb1500x5001"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5698">
+                  <span class="category-dropdown-text179 Title16PXMedium">
+                    RGB liquid CPU Cooler
+                  </span>
+                  <div class="category-dropdown-frame56717">
+                    <span class="category-dropdown-text180 Title16PXMedium">
+                      $160
+                    </span>
+                    <span class="category-dropdown-text181">$170</span>
+                  </div>
+                  <div class="category-dropdown-frame56617">
+                    <img
+                      src="public/external/fourhalfstari163-3ymh.svg"
+                      alt="FourHalfStarI163"
+                      class="category-dropdown-four-half-star4"
+                    />
+                    <span class="category-dropdown-text182 Title14PXSemibold">
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-cart16">
+                <div class="category-dropdown-cart17">
+                  <div class="category-dropdown-frame56813">
+                    <div class="category-dropdown-fill-heart18">
+                      <img
+                        src="public/external/ellipse12i163-vkj-200h.png"
+                        alt="Ellipse12I163"
+                        class="category-dropdown-ellipse1218"
+                      />
+                      <img
+                        src="public/external/heartsmalli163-bey.svg"
+                        alt="heartsmallI163"
+                        class="category-dropdown-heartsmall17"
+                      />
+                    </div>
+                    <div class="category-dropdown-fill-eye18">
+                      <img
+                        src="public/external/ellipse13i163-810f-200h.png"
+                        alt="Ellipse13I163"
+                        class="category-dropdown-ellipse1318"
+                      />
+                      <div class="category-dropdown-quick-view18">
+                        <div class="category-dropdown-group18">
+                          <img
+                            src="public/external/vectori163-uamm.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector24"
+                          />
+                          <img
+                            src="public/external/vectori163-buz.svg"
+                            alt="VectorI163"
+                            class="category-dropdown-vector25"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame6122">
+                    <img
+                      src="public/external/sammoghadamkhamsehl7mqshlauunsplash1i163-4xpp-200w.png"
+                      alt="sammoghadamkhamsehL7MQsHlaUunsplash1I163"
+                      class="category-dropdown-sammoghadamkhamseh-l7m-qs-hla-uunsplash1"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-frame5699">
+                  <span class="category-dropdown-text183 Title16PXMedium">
+                    Small BookSelf
+                  </span>
+                  <div class="category-dropdown-frame56718">
+                    <span class="category-dropdown-text184 Title16PXMedium">
+                      $360
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame56618">
+                    <img
+                      src="public/external/fivestari163-wved.svg"
+                      alt="FivestarI163"
+                      class="category-dropdown-fivestar4"
+                    />
+                    <span class="category-dropdown-text185 Title14PXSemibold">
+                      (65)
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-frame736">
+            <div class="category-dropdown-frame735">
+              <div class="category-dropdown-frame733">
+                <div class="category-dropdown-frame6221">
+                  <div class="category-dropdown-frame6191">
+                    <div class="category-dropdown-rectangle184">
+                      <img
+                        src="public/external/rectangle17i163-dueb-200w.png"
+                        alt="Rectangle17I163"
+                        class="category-dropdown-rectangle174"
+                      />
+                    </div>
+                    <span class="category-dropdown-text186 Title16PXSemibold">
+                      Our Products
+                    </span>
+                  </div>
+                  <span class="category-dropdown-text187 Heading36PXSemiBold">
+                    Explore Our Products
+                  </span>
+                </div>
+                <div class="category-dropdown-frame616">
+                  <div class="category-dropdown-fill-with-left-arrow3">
+                    <img
+                      src="public/external/ellipse15i163-sp2-200h.png"
+                      alt="Ellipse15I163"
+                      class="category-dropdown-ellipse153"
+                    />
+                    <img
+                      src="public/external/iconsarrowlefti163-b9tc.svg"
+                      alt="iconsarrowleftI163"
+                      class="category-dropdown-iconsarrowleft3"
+                    />
+                  </div>
+                  <div class="category-dropdown-fillwith-right-arrow3">
+                    <img
+                      src="public/external/ellipse16i163-pdx6-200h.png"
+                      alt="Ellipse16I163"
+                      class="category-dropdown-ellipse163"
+                    />
+                    <img
+                      src="public/external/iconsarrowrighti163-x3v.svg"
+                      alt="iconsarrowrightI163"
+                      class="category-dropdown-iconsarrowright4"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-frame734">
+                <div class="category-dropdown-frame617">
+                  <div class="category-dropdown-cart18">
+                    <div class="category-dropdown-cart19">
+                      <div class="category-dropdown-frame56814">
+                        <div class="category-dropdown-fill-heart19">
+                          <img
+                            src="public/external/ellipse12i163-8zin-200h.png"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1219"
+                          />
+                          <img
+                            src="public/external/heartsmalli163-8hp.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall18"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye19">
+                          <img
+                            src="public/external/ellipse13i163-bjad-200h.png"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1319"
+                          />
+                          <div class="category-dropdown-quick-view19">
+                            <div class="category-dropdown-group19">
+                              <img
+                                src="public/external/vectori163-xu9l.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector26"
+                              />
+                              <img
+                                src="public/external/vectori163-l06.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector27"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-frame6041">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="IMAGE71RdoeXxtrL1I163"
+                          class="category-dropdown-image71-rdoe-xxtr-l1"
+                        />
+                      </div>
+                    </div>
+                    <div class="category-dropdown-frame5741">
+                      <span class="category-dropdown-text188 Title16PXMedium">
+                        Breed Dry Dog Food
+                      </span>
+                      <div class="category-dropdown-frame5731">
+                        <div class="category-dropdown-frame56719">
+                          <span
+                            class="category-dropdown-text189 Title16PXMedium"
+                          >
+                            $100
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56619">
+                          <img
+                            src="public/external/threestari163-kun8.svg"
+                            alt="ThreeStarI163"
+                            class="category-dropdown-three-star"
+                          />
+                          <span
+                            class="category-dropdown-text190 Title14PXSemibold"
+                          >
+                            (35)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-cart20">
+                    <div class="category-dropdown-cart21">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Rectangle15I163"
+                        class="category-dropdown-rectangle152"
+                      />
+                      <span class="category-dropdown-text191 Title16PXMedium">
+                        Add To Cart
+                      </span>
+                      <div class="category-dropdown-frame56815">
+                        <div class="category-dropdown-fill-heart20">
+                          <img
+                            src="public/external/ellipse12i163-fh2t-200h.png"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1220"
+                          />
+                          <img
+                            src="public/external/heartsmalli163-9fop.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall19"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye20">
+                          <img
+                            src="public/external/ellipse13i163-hb0d-200h.png"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1320"
+                          />
+                          <div class="category-dropdown-quick-view20">
+                            <div class="category-dropdown-group20">
+                              <img
+                                src="public/external/vectori163-91ao.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector28"
+                              />
+                              <img
+                                src="public/external/vectori163-vz5.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector29"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-frame6042">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="eos250d03500x5001I163"
+                          class="category-dropdown-eos250d03500x5001"
+                        />
+                      </div>
+                    </div>
+                    <div class="category-dropdown-frame5742">
+                      <span class="category-dropdown-text192 Title16PXMedium">
+                        CANON EOS DSLR Camera
+                      </span>
+                      <div class="category-dropdown-frame5732">
+                        <div class="category-dropdown-frame56720">
+                          <span
+                            class="category-dropdown-text193 Title16PXMedium"
+                          >
+                            $360
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56620">
+                          <img
+                            src="public/external/fourstari163-og48.svg"
+                            alt="FourStarI163"
+                            class="category-dropdown-four-star2"
+                          />
+                          <span
+                            class="category-dropdown-text194 Title14PXSemibold"
+                          >
+                            (95)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-cart22">
+                    <div class="category-dropdown-cart23">
+                      <div class="category-dropdown-frame56816">
+                        <div class="category-dropdown-fill-heart21">
+                          <img
+                            src="public/external/ellipse12i163-a8ae-200h.png"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1221"
+                          />
+                          <img
+                            src="public/external/heartsmalli163-cpis.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall20"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye21">
+                          <img
+                            src="public/external/ellipse13i163-ela4-200h.png"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1321"
+                          />
+                          <div class="category-dropdown-quick-view21">
+                            <div class="category-dropdown-group21">
+                              <img
+                                src="public/external/vectori163-wpu9.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector30"
+                              />
+                              <img
+                                src="public/external/vectori163-xdv9.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector31"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-frame6043">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="ideapadgaming3i01500x5001I163"
+                          class="category-dropdown-ideapadgaming3i01500x5001"
+                        />
+                      </div>
+                    </div>
+                    <div class="category-dropdown-frame5743">
+                      <span class="category-dropdown-text195 Title16PXMedium">
+                        ASUS FHD Gaming Laptop
+                      </span>
+                      <div class="category-dropdown-frame5733">
+                        <div class="category-dropdown-frame56721">
+                          <span
+                            class="category-dropdown-text196 Title16PXMedium"
+                          >
+                            $700
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56621">
+                          <img
+                            src="public/external/fivestari163-c89.svg"
+                            alt="FivestarI163"
+                            class="category-dropdown-fivestar5"
+                          />
+                          <span
+                            class="category-dropdown-text197 Title14PXSemibold"
+                          >
+                            (325)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="category-dropdown-cart-with-flat-discount-cart-with-flat-discount-cart-with-fl"
+                  >
+                    <div class="category-dropdown-cart24">
+                      <div class="category-dropdown-frame56817">
+                        <div class="category-dropdown-fill-heart22">
+                          <img
+                            src="public/external/ellipse12i163-1g8m-200h.png"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1222"
+                          />
+                          <img
+                            src="public/external/heartsmalli163-psbp.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall21"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye22">
+                          <img
+                            src="public/external/ellipse13i163-ys8a-200h.png"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1322"
+                          />
+                          <div class="category-dropdown-quick-view22">
+                            <div class="category-dropdown-group22">
+                              <img
+                                src="public/external/vectori163-q9r.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector32"
+                              />
+                              <img
+                                src="public/external/vectori163-02tc.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector33"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-frame6044"></div>
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="curologyj7pKVQrTUsMunsplash1I163"
+                        class="category-dropdown-curologyj7p-kv-qr-t-us-munsplash1"
+                      />
+                    </div>
+                    <div class="category-dropdown-frame5744">
+                      <span class="category-dropdown-text198 Title16PXMedium">
+                        Curology Product Set
+                      </span>
+                      <div class="category-dropdown-frame5734">
+                        <div class="category-dropdown-frame56722">
+                          <span
+                            class="category-dropdown-text199 Title16PXMedium"
+                          >
+                            $500
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56622">
+                          <img
+                            src="public/external/fourstari163-vtn.svg"
+                            alt="FourStarI163"
+                            class="category-dropdown-four-star3"
+                          />
+                          <span
+                            class="category-dropdown-text200 Title14PXSemibold"
+                          >
+                            (145)
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="category-dropdown-frame618">
+                  <div class="category-dropdown-cart25">
+                    <div class="category-dropdown-cart26">
+                      <div class="category-dropdown-frame56818">
+                        <div class="category-dropdown-fill-heart23">
+                          <img
+                            src="public/external/ellipse12i163-sppm-200h.png"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1223"
+                          />
+                          <img
+                            src="public/external/heartsmalli163-pwq.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall22"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye23">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1323"
+                          />
+                          <div class="category-dropdown-quick-view23">
+                            <div class="category-dropdown-group23">
+                              <img
+                                src="public/external/vectori163-8j9k.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector34"
+                              />
+                              <img
+                                src="public/external/vectori163-orct.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector35"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <button class="category-dropdown-new-button1">
+                        <span
+                          class="category-dropdown-text201 Title12PXRegular"
+                        >
+                          NEW
+                        </span>
+                      </button>
+                      <div class="category-dropdown-frame6081">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="NewMercedesBenzGtrLicensedRideonCarKidsElectricToyI163"
+                          class="category-dropdown-new-mercedes-benz-gtr-licensed-rideon-car-kids-electric-toy"
+                        />
+                      </div>
+                    </div>
+                    <div class="category-dropdown-frame5745">
+                      <span class="category-dropdown-text202 Title16PXMedium">
+                        Kids Electric Car
+                      </span>
+                      <div class="category-dropdown-frame5735">
+                        <div class="category-dropdown-frame56723">
+                          <span
+                            class="category-dropdown-text203 Title16PXMedium"
+                          >
+                            $960
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56623">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="FivestarI163"
+                            class="category-dropdown-fivestar6"
+                          />
+                          <span
+                            class="category-dropdown-text204 Title14PXSemibold"
+                          >
+                            (65)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-colour-chnage1">
+                        <div class="category-dropdown-group10000059351">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse9I163"
+                            class="category-dropdown-ellipse91"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse10I163"
+                            class="category-dropdown-ellipse101"
+                          />
+                        </div>
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Ellipse8I163"
+                          class="category-dropdown-ellipse81"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-cart27">
+                    <div class="category-dropdown-cart28">
+                      <div class="category-dropdown-frame56819">
+                        <div class="category-dropdown-fill-heart24">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1224"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall23"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye24">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1324"
+                          />
+                          <div class="category-dropdown-quick-view24">
+                            <div class="category-dropdown-group24">
+                              <img
+                                src="public/external/vectori163-a6xr.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector36"
+                              />
+                              <img
+                                src="public/external/vectori163-t99n.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector37"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-frame6082">
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="CopaSense1I163"
+                          class="category-dropdown-copa-sense1"
+                        />
+                      </div>
+                    </div>
+                    <div class="category-dropdown-frame5746">
+                      <span class="category-dropdown-text205 Title16PXMedium">
+                        Jr. Zoom Soccer Cleats
+                      </span>
+                      <div class="category-dropdown-frame5736">
+                        <div class="category-dropdown-frame56724">
+                          <span
+                            class="category-dropdown-text206 Title16PXMedium"
+                          >
+                            $1160
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56624">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="FivestarI163"
+                            class="category-dropdown-fivestar7"
+                          />
+                          <span
+                            class="category-dropdown-text207 Title14PXSemibold"
+                          >
+                            (35)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-colour-chnage2">
+                        <div class="category-dropdown-group10000059352">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse9I163"
+                            class="category-dropdown-ellipse92"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse10I163"
+                            class="category-dropdown-ellipse102"
+                          />
+                        </div>
+                        <img
+                          src="https://play.teleporthq.io/static/svg/default-img.svg"
+                          alt="Ellipse8I163"
+                          class="category-dropdown-ellipse82"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-cart29">
+                    <div class="category-dropdown-cart30">
+                      <div class="category-dropdown-frame56820">
+                        <div class="category-dropdown-fill-heart25">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1225"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall24"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye25">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1325"
+                          />
+                          <div class="category-dropdown-quick-view25">
+                            <div class="category-dropdown-group25">
+                              <img
+                                src="public/external/vectori163-e8w.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector38"
+                              />
+                              <img
+                                src="public/external/vectori163-13h.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector39"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <button class="category-dropdown-new-button2">
+                        <span
+                          class="category-dropdown-text208 Title12PXRegular"
+                        >
+                          NEW
+                        </span>
+                      </button>
+                      <div class="category-dropdown-frame6083">
+                        <img
+                          src="public/external/gp11prd31i163-ejfb-200h.png"
+                          alt="GP11PRD31I163"
+                          class="category-dropdown-gp11prd31"
+                        />
+                      </div>
+                    </div>
+                    <div class="category-dropdown-frame5747">
+                      <span class="category-dropdown-text209 Title16PXMedium">
+                        GP11 Shooter USB Gamepad
+                      </span>
+                      <div class="category-dropdown-frame5737">
+                        <div class="category-dropdown-frame56725">
+                          <span
+                            class="category-dropdown-text210 Title16PXMedium"
+                          >
+                            $660
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56625">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="FourHalfStarI163"
+                            class="category-dropdown-four-half-star5"
+                          />
+                          <span
+                            class="category-dropdown-text211 Title14PXSemibold"
+                          >
+                            (55)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-colour-chnage3">
+                        <div class="category-dropdown-group10000059353">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse9I163"
+                            class="category-dropdown-ellipse93"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse10I163"
+                            class="category-dropdown-ellipse103"
+                          />
+                        </div>
+                        <img
+                          src="public/external/ellipse8i163-t2vg-200h.png"
+                          alt="Ellipse8I163"
+                          class="category-dropdown-ellipse83"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-cart31">
+                    <div class="category-dropdown-cart32">
+                      <div class="category-dropdown-frame56821">
+                        <div class="category-dropdown-fill-heart26">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse12I163"
+                            class="category-dropdown-ellipse1226"
+                          />
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="heartsmallI163"
+                            class="category-dropdown-heartsmall25"
+                          />
+                        </div>
+                        <div class="category-dropdown-fill-eye26">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="Ellipse13I163"
+                            class="category-dropdown-ellipse1326"
+                          />
+                          <div class="category-dropdown-quick-view26">
+                            <div class="category-dropdown-group26">
+                              <img
+                                src="public/external/vectori163-aliek.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector40"
+                              />
+                              <img
+                                src="public/external/vectori163-fmf7.svg"
+                                alt="VectorI163"
+                                class="category-dropdown-vector41"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-frame6084">
+                        <img
+                          src="public/external/image698717z8a1x34750011000000lightreversiblequilti163-02cb-200h.png"
+                          alt="IMAGE698717Z8A1X34750011000000LightReversiblequiltI163"
+                          class="category-dropdown-image698717z8a1x34750011000000-light-reversiblequilt"
+                        />
+                      </div>
+                    </div>
+                    <div class="category-dropdown-frame5748">
+                      <span class="category-dropdown-text212 Title16PXMedium">
+                        Quilted Satin Jacket
+                      </span>
+                      <div class="category-dropdown-frame5738">
+                        <div class="category-dropdown-frame56726">
+                          <span
+                            class="category-dropdown-text213 Title16PXMedium"
+                          >
+                            $660
+                          </span>
+                        </div>
+                        <div class="category-dropdown-frame56626">
+                          <img
+                            src="https://play.teleporthq.io/static/svg/default-img.svg"
+                            alt="FourHalfStarI163"
+                            class="category-dropdown-four-half-star6"
+                          />
+                          <span
+                            class="category-dropdown-text214 Title14PXSemibold"
+                          >
+                            (55)
+                          </span>
+                        </div>
+                      </div>
+                      <div class="category-dropdown-colour-chnage4">
+                        <div class="category-dropdown-group10000059354">
+                          <img
+                            src="public/external/ellipse9i163-qn0d-200h.png"
+                            alt="Ellipse9I163"
+                            class="category-dropdown-ellipse94"
+                          />
+                          <img
+                            src="public/external/ellipse10i163-8m0u-200h.png"
+                            alt="Ellipse10I163"
+                            class="category-dropdown-ellipse104"
+                          />
+                        </div>
+                        <img
+                          src="public/external/ellipse8i163-s8t-200h.png"
+                          alt="Ellipse8I163"
+                          class="category-dropdown-ellipse84"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="category-dropdown-frame627">
+              <span class="category-dropdown-text215 Title16PXMedium">
+                View All Products
+              </span>
+            </div>
+          </div>
+          <div class="category-dropdown-frame740">
+            <div class="category-dropdown-frame6222">
+              <div class="category-dropdown-frame6192">
+                <div class="category-dropdown-rectangle185">
+                  <img
+                    src="public/external/rectangle17i163-eatn-200w.png"
+                    alt="Rectangle17I163"
+                    class="category-dropdown-rectangle175"
+                  />
+                </div>
+                <span class="category-dropdown-text216 Title16PXSemibold">
+                  Featured
+                </span>
+              </div>
+              <span class="category-dropdown-text217 Heading36PXSemiBold">
+                New Arrival
+              </span>
+            </div>
+            <div class="category-dropdown-frame739">
+              <div class="category-dropdown-frame684">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="ps5slimgoedkopeplaystationlarge11632"
+                  class="category-dropdown-ps5slimgoedkopeplaystationlarge1"
+                />
+                <div class="category-dropdown-frame693">
+                  <div class="category-dropdown-frame6891">
+                    <span class="category-dropdown-text218 Heading24PXSemiBold">
+                      PlayStation 5
+                    </span>
+                    <span class="category-dropdown-text219 Title14PXRegular">
+                      Black and White version of the PS5 coming out on sale.
+                    </span>
+                  </div>
+                  <div class="category-dropdown-frame6881">
+                    <span class="category-dropdown-text220 Title16PXMedium">
+                      Shop Now
+                    </span>
+                    <div class="category-dropdown-under-line1">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="Line1I163"
+                        class="category-dropdown-line11"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-frame738">
+                <div class="category-dropdown-frame685">
+                  <img
+                    src="public/external/attractivewomanwearinghatposingblackbackground11632-2xdl-500w.png"
+                    alt="attractivewomanwearinghatposingblackbackground11632"
+                    class="category-dropdown-attractivewomanwearinghatposingblackbackground1"
+                  />
+                  <div class="category-dropdown-frame692">
+                    <div class="category-dropdown-frame6892">
+                      <span
+                        class="category-dropdown-text221 Heading24PXSemiBold"
+                      >
+                        Women’s Collections
+                      </span>
+                      <span class="category-dropdown-text222 Title14PXRegular">
+                        Featured woman collections that give you another vibe.
+                      </span>
+                    </div>
+                    <div class="category-dropdown-frame6882">
+                      <span class="category-dropdown-text223 Title16PXMedium">
+                        Shop Now
+                      </span>
+                      <div class="category-dropdown-under-line2">
+                        <img
+                          src="public/external/line1i163-zmaf.svg"
+                          alt="Line1I163"
+                          class="category-dropdown-line12"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="category-dropdown-frame737">
+                  <div class="category-dropdown-frame686">
+                    <img
+                      src="public/external/ellipse241632-9x1.svg"
+                      alt="Ellipse241632"
+                      class="category-dropdown-ellipse241"
+                    />
+                    <div class="category-dropdown-frame707">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="IMAGE69694768amazonechopngcliparttransparentamazon1632"
+                        class="category-dropdown-image69694768amazonechopngcliparttransparentamazon"
+                      />
+                    </div>
+                    <div class="category-dropdown-frame6911">
+                      <div class="category-dropdown-frame6901">
+                        <span
+                          class="category-dropdown-text224 Heading24PXSemiBold"
+                        >
+                          Speakers
+                        </span>
+                        <span
+                          class="category-dropdown-text225 Title14PXRegular"
+                        >
+                          Amazon wireless speakers
+                        </span>
+                      </div>
+                      <div class="category-dropdown-frame6883">
+                        <span class="category-dropdown-text226 Title16PXMedium">
+                          Shop Now
+                        </span>
+                        <div class="category-dropdown-under-line3">
+                          <img
+                            src="public/external/line1i163-c2ki.svg"
+                            alt="Line1I163"
+                            class="category-dropdown-line13"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="category-dropdown-frame687">
+                    <img
+                      src="public/external/ellipse241632-pqzs.svg"
+                      alt="Ellipse241632"
+                      class="category-dropdown-ellipse242"
+                    />
+                    <div class="category-dropdown-frame706">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="IMAGE652e82cd70aa6522dd785109a455904c1632"
+                        class="category-dropdown-image652e82cd70aa6522dd785109a455904c"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-frame6912">
+            <div class="category-dropdown-frame6902">
+              <span class="category-dropdown-text227 Heading24PXSemiBold">
+                Perfume
+              </span>
+              <span class="category-dropdown-text228 Title14PXRegular">
+                GUCCI INTENSE OUD EDP
+              </span>
+            </div>
+            <div class="category-dropdown-frame6884">
+              <span class="category-dropdown-text229 Title16PXMedium">
+                Shop Now
+              </span>
+              <div class="category-dropdown-under-line4">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Line1I163"
+                  class="category-dropdown-line14"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-frame7021">
+            <div class="category-dropdown-frame701">
+              <div class="category-dropdown-services1">
+                <div class="category-dropdown-group10000059381">
+                  <img
+                    src="public/external/ellipse6i163-rpwe-200h.png"
+                    alt="Ellipse6I163"
+                    class="category-dropdown-ellipse62"
+                  />
+                  <img
+                    src="public/external/ellipse5i163-6qt9-200h.png"
+                    alt="Ellipse5I163"
+                    class="category-dropdown-ellipse52"
+                  />
+                </div>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="icondeliveryI163"
+                  class="category-dropdown-icondelivery"
+                />
+              </div>
+              <div class="category-dropdown-frame695">
+                <span class="category-dropdown-text230 Title20PXSemibold">
+                  FREE AND FAST DELIVERY
+                </span>
+                <span class="category-dropdown-text231 Title14PXRegular">
+                  Free delivery for all orders over $140
+                </span>
+              </div>
+            </div>
+            <div class="category-dropdown-frame7022">
+              <div class="category-dropdown-services2">
+                <div class="category-dropdown-group10000059382">
+                  <img
+                    src="public/external/ellipse6i163-snl-200h.png"
+                    alt="Ellipse6I163"
+                    class="category-dropdown-ellipse63"
+                  />
+                  <img
+                    src="public/external/ellipse5i163-4awm-200h.png"
+                    alt="Ellipse5I163"
+                    class="category-dropdown-ellipse53"
+                  />
+                </div>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="IconCustomerserviceI163"
+                  class="category-dropdown-icon-customerservice"
+                />
+              </div>
+              <div class="category-dropdown-frame696">
+                <span class="category-dropdown-text232 Title20PXSemibold">
+                  24/7 CUSTOMER SERVICE
+                </span>
+                <span class="category-dropdown-text233 Title14PXRegular">
+                  Friendly 24/7 customer support
+                </span>
+              </div>
+            </div>
+            <div class="category-dropdown-frame703">
+              <div class="category-dropdown-services3">
+                <div class="category-dropdown-group10000059383">
+                  <img
+                    src="public/external/ellipse6i163-p5vqf-200h.png"
+                    alt="Ellipse6I163"
+                    class="category-dropdown-ellipse64"
+                  />
+                  <img
+                    src="public/external/ellipse5i163-qxof-200h.png"
+                    alt="Ellipse5I163"
+                    class="category-dropdown-ellipse54"
+                  />
+                </div>
+                <div class="category-dropdown-iconsecure">
+                  <div class="category-dropdown-vuesaxoutlineshieldtick">
+                    <div class="category-dropdown-shieldtick">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector42"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector43"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="category-dropdown-frame697">
+                <span class="category-dropdown-text234 Title20PXSemibold">
+                  MONEY BACK GUARANTEE
+                </span>
+                <span class="category-dropdown-text235 Title14PXRegular">
+                  We reurn money within 30 days
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-footer">
+            <div class="category-dropdown-frame643">
+              <div class="category-dropdown-under-line5">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="Line1I163"
+                  class="category-dropdown-line15"
+                />
+              </div>
+              <div class="category-dropdown-frame67">
+                <div class="category-dropdown-frame66">
+                  <div class="category-dropdown-iconcopyright">
+                    <div class="category-dropdown-group27">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector44"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector45"
+                      />
+                    </div>
+                  </div>
+                  <span class="category-dropdown-text236 Title16PXRegular">
+                    Copyright Rimel 2022. All right reserved
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="category-dropdown-frame743">
+              <div class="category-dropdown-frame717">
+                <div class="category-dropdown-frame716">
+                  <div class="category-dropdown-frame715">
+                    <div class="category-dropdown-logo1">
+                      <span class="category-dropdown-text237 Heading24PXBold">
+                        Exclusive
+                      </span>
+                    </div>
+                    <span class="category-dropdown-text238 Title20PXMedium">
+                      Subscribe
+                    </span>
+                  </div>
+                  <span class="category-dropdown-text239 Title16PXRegular">
+                    Get 10% off your first order
+                  </span>
+                </div>
+                <div class="category-dropdown-send-mail">
+                  <span class="category-dropdown-text240 Title16PXRegular">
+                    Enter your email
+                  </span>
+                  <img
+                    src="public/external/iconsendi163-s77.svg"
+                    alt="iconsendI163"
+                    class="category-dropdown-iconsend"
+                  />
+                </div>
+              </div>
+              <div class="category-dropdown-frame713">
+                <span class="category-dropdown-text241 Title20PXMedium">
+                  Support
+                </span>
+                <div class="category-dropdown-frame712">
+                  <span class="category-dropdown-text242 Title16PXRegular">
+                    111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.
+                  </span>
+                  <span class="category-dropdown-text243 Title16PXRegular">
+                    exclusive@gmail.com
+                  </span>
+                  <span class="category-dropdown-text244 Title16PXRegular">
+                    +88015-88888-9999
+                  </span>
+                </div>
+              </div>
+              <div class="category-dropdown-frame711">
+                <span class="category-dropdown-text245 Title20PXMedium">
+                  Account
+                </span>
+                <div class="category-dropdown-frame710">
+                  <span class="category-dropdown-text246 Title16PXRegular">
+                    My Account
+                  </span>
+                  <span class="category-dropdown-text247 Title16PXRegular">
+                    Login / Register
+                  </span>
+                  <span class="category-dropdown-text248 Title16PXRegular">
+                    Cart
+                  </span>
+                  <span class="category-dropdown-text249 Title16PXRegular">
+                    Wishlist
+                  </span>
+                  <span class="category-dropdown-text250 Title16PXRegular">
+                    Shop
+                  </span>
+                </div>
+              </div>
+              <div class="category-dropdown-frame709">
+                <span class="category-dropdown-text251 Title20PXMedium">
+                  Quick Link
+                </span>
+                <div class="category-dropdown-frame708">
+                  <span class="category-dropdown-text252 Title16PXRegular">
+                    Privacy Policy
+                  </span>
+                  <span class="category-dropdown-text253 Title16PXRegular">
+                    Terms Of Use
+                  </span>
+                  <span class="category-dropdown-text254 Title16PXRegular">
+                    FAQ
+                  </span>
+                  <span class="category-dropdown-text255 Title16PXRegular">
+                    Contact
+                  </span>
+                </div>
+              </div>
+              <div class="category-dropdown-frame742">
+                <div class="category-dropdown-frame721">
+                  <span class="category-dropdown-text256 Title20PXMedium">
+                    Download App
+                  </span>
+                  <div class="category-dropdown-frame720">
+                    <span class="category-dropdown-text257 Title12PXMedium">
+                      Save $3 with App New User Only
+                    </span>
+                    <div class="category-dropdown-frame719">
+                      <div class="category-dropdown-qr-code">
+                        <img
+                          src="public/external/qrcode1i163-09j-200h.png"
+                          alt="Qrcode1I163"
+                          class="category-dropdown-qrcode1"
+                        />
+                      </div>
+                      <div class="category-dropdown-frame718">
+                        <div class="category-dropdown-google-play">
+                          <img
+                            src="public/external/pngtransparentgoogleplaystorelogogoogleplayappstori163-uno7-200h.png"
+                            alt="pngtransparentgoogleplaystorelogogoogleplayappstorI163"
+                            class="category-dropdown-pngtransparentgoogleplaystorelogogoogleplayappstor"
+                          />
+                          <img
+                            src="public/external/vector1i163-e929.svg"
+                            alt="Vector1I163"
+                            class="category-dropdown-vector1"
+                          />
+                          <img
+                            src="public/external/vector2i163-hnqp.svg"
+                            alt="Vector2I163"
+                            class="category-dropdown-vector2"
+                          />
+                          <img
+                            src="public/external/vector3i163-12qp.svg"
+                            alt="Vector3I163"
+                            class="category-dropdown-vector3"
+                          />
+                          <img
+                            src="public/external/vector4i163-p67h.svg"
+                            alt="Vector4I163"
+                            class="category-dropdown-vector4"
+                          />
+                        </div>
+                        <div class="category-dropdown-app-store">
+                          <img
+                            src="public/external/downloadappstorei163-jm7m-200h.png"
+                            alt="downloadappstoreI163"
+                            class="category-dropdown-downloadappstore"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="category-dropdown-frame741">
+                  <img
+                    src="public/external/iconfacebooki163-ngam.svg"
+                    alt="IconFacebookI163"
+                    class="category-dropdown-icon-facebook"
+                  />
+                  <div class="category-dropdown-icon-twitter">
+                    <div class="category-dropdown-group28">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector46"
+                      />
+                    </div>
+                  </div>
+                  <div class="category-dropdown-iconinstagram">
+                    <div class="category-dropdown-group29">
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector47"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector48"
+                      />
+                      <img
+                        src="https://play.teleporthq.io/static/svg/default-img.svg"
+                        alt="VectorI163"
+                        class="category-dropdown-vector49"
+                      />
+                    </div>
+                  </div>
+                  <img
+                    src="public/external/iconlinkedini163-7fb6.svg"
+                    alt="IconLinkedinI163"
+                    class="category-dropdown-icon-linkedin"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-top-header">
+            <div class="category-dropdown-frame746">
+              <div class="category-dropdown-frame555">
+                <span class="category-dropdown-text258 Title14PXRegular">
+                  Summer Sale For All Swim Suits And Free Express Delivery - OFF
+                  50%!
+                </span>
+                <span class="category-dropdown-text259">ShopNow</span>
+              </div>
+              <div class="category-dropdown-frame549">
+                <span class="category-dropdown-text260 Title14PXRegular">
+                  English
+                </span>
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="DropDownI163"
+                  class="category-dropdown-drop-down3"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-header1">
+            <div class="category-dropdown-frame556">
+              <div class="category-dropdown-logo2">
+                <span class="category-dropdown-text261 Heading24PXBold">
+                  Exclusive
+                </span>
+              </div>
+              <div class="category-dropdown-frame554">
+                <div class="category-dropdown-header2">
+                  <span class="category-dropdown-text262 Title16PXRegular">
+                    Home
+                  </span>
+                  <div class="category-dropdown-under-line6">
+                    <img
+                      src="public/external/line1i163-mgj.svg"
+                      alt="Line1I163"
+                      class="category-dropdown-line16"
+                    />
+                  </div>
+                </div>
+                <div class="category-dropdown-header3">
+                  <span class="category-dropdown-text263 Title16PXRegular">
+                    Contact
+                  </span>
+                </div>
+                <div class="category-dropdown-header4">
+                  <span class="category-dropdown-text264 Title16PXRegular">
+                    About
+                  </span>
+                </div>
+                <div class="category-dropdown-header5">
+                  <span class="category-dropdown-text265 Title16PXRegular">
+                    Sign Up
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="category-dropdown-frame552">
+              <div class="category-dropdown-search-component-set">
+                <div class="category-dropdown-frame550">
+                  <span class="category-dropdown-text266 Title12PXRegular">
+                    What are you looking for?
+                  </span>
+                  <img
+                    src="public/external/component2i163-5txs.svg"
+                    alt="Component2I163"
+                    class="category-dropdown-component2"
+                  />
+                </div>
+              </div>
+              <div class="category-dropdown-frame551">
+                <img
+                  src="https://play.teleporthq.io/static/svg/default-img.svg"
+                  alt="WishlistI163"
+                  class="category-dropdown-wishlist"
+                />
+                <div class="category-dropdown-cart1withbuy">
+                  <img
+                    src="public/external/cart1i163-y8o5.svg"
+                    alt="Cart1I163"
+                    class="category-dropdown-cart1"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="category-dropdown-line31">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Line3I163"
+              class="category-dropdown-line32"
+            />
+          </div>
+          <div class="category-dropdown-fillwith-up-arrow">
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="Ellipse16I165"
+              class="category-dropdown-ellipse164"
+            />
+            <img
+              src="https://play.teleporthq.io/static/svg/default-img.svg"
+              alt="iconsarrowupI165"
+              class="category-dropdown-iconsarrowup"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
